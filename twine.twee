@@ -3019,7 +3019,7 @@ Have you ever imagined a different version of your classroom, school or town?
           </div>
         </main>
  </div>
-   <<timed 6s>>
+   <<timed 4s>>
         <<goto "stage3-tutorials-menu">>
         <</timed>>
 
@@ -3110,7 +3110,7 @@ Have you ever imagined a different version of your classroom, school or town?
  </div>
          <</if>>
         
-   <<timed 6s>>
+   <<timed 4s>>
         <<goto $nextPassage>>
         <</timed>>
 
