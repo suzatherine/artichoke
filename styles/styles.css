@@ -1609,7 +1609,7 @@ input[type='text']::placeholder {
 #dream-jars {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap:0;
+  gap: 1rem;
   width: min(100%, 175vh);
   margin: 0 auto;
 }
@@ -1631,7 +1631,7 @@ input[type='text']::placeholder {
 #dream-jar-draggable-activity #dream-jars .dream-jar-item {
   container-type: inline-size;
   flex: none;
-  height: min(100cqh, calc(100cqw * 578 / 930));
+  height: min(100cqh, calc((100cqw - 2rem) * 578 / 930));
   aspect-ratio: 310 / 578;
   min-height: 0;
 }
