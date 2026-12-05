@@ -32,8 +32,8 @@
   --input-bg-color-hover: rgba(0,0,0,0.1);;
   --font-chapter: 'FSMe', sans-serif;
   --font-headings: 'Fantastic Mr Font', sans-serif;
-  --font-body: 'FSMe', sans-serif;
-  --font-story: 'FSMe', sans-serif;
+  --font-body: 'Tablet Gothic', sans-serif;
+  --font-story: 'Tablet Gothic', sans-serif;
   --padding: 2rem;
   --box-shadow: 0.5rem 0.5rem black;
 }
@@ -59,6 +59,41 @@
   font-family: 'FSMe';
   src: url('/assets/font/FSME/FSMe-Regular.otf') format('opentype');
   font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tablet Gothic';
+  src: url('../assets/font/TabletGothic/Tablet Gothic W02 Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tablet Gothic';
+  src: url('../assets/font/TabletGothic/Tablet Gothic W02 SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tablet Gothic';
+  src: url('../assets/font/TabletGothic/Tablet Gothic W02 Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tablet Gothic';
+  src: url('../assets/font/TabletGothic/Tablet Gothic W04 ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tablet Gothic';
+  src: url('../assets/font/TabletGothic/Tablet Gothic W04 Heavy.ttf') format('truetype');
+  font-weight: 900;
   font-style: normal;
 }
 
@@ -111,11 +146,6 @@
   color: var(--palette-navy);
 }
 
-.cream-bg {
-   background-image: url('../assets/img/bgs/01 LOGIN.jpg');
-  color:var(--palette-navy);
-}
-
 .bg {
   background-size: cover;
   background-position: center;
@@ -156,13 +186,12 @@ button:active {
 .bolder{
   font-weight: 800;
   font-size: 4rem;
-  color: var(--palette-dark-green)
 }
 
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   .shimmering {
     display: inline-block;
-    background: linear-gradient(110deg, var(--palette-dark-green) 35%, #4c8069 50%, var(--palette-dark-green) 65%);
+    background: linear-gradient(110deg, white 35%, #4c8069 50%, var(--palette-navy) 65%);
     background-size: 250% 100%;
     background-clip: text;
     -webkit-background-clip: text;
@@ -1834,6 +1863,10 @@ input[type='text']::placeholder {
   font-weight: 400;
   line-height: 1.25;
   margin: 0;
+}
+
+.tablet-gothic {
+  font-family: 'Tablet Gothic', sans-serif;
 }
 
 
