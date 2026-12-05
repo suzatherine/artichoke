@@ -1316,6 +1316,9 @@ codeword11: {
 /* IFRAME  */
  <img src="assets/img/placeholder.jpeg"/>
 </div>
+<div class="video-next-button">
+    <<include "nextBtn">>
+</div>
 </main>
 <<include "footerFullScreenVideo">>
 

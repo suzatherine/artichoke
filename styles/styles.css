@@ -1239,20 +1239,47 @@ input[type='text']::placeholder {
   width: 100%;
   min-height: 0;
   max-height: 80vh;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, min(1200px, 80vw, calc(100% - 14rem))) minmax(0, 1fr);
   align-items: center;
+  gap: 1rem;
   padding: 1.5rem;
 }
 
+.full-screen-video::before {
+  content: "";
+}
+
 .full-screen-video .video-wrapper {
-  width: min(1200px, 80vw);
+  width: 100%;
+  height: auto;
+  min-width: 0;
   aspect-ratio: 16 / 9;
   border: 3px solid #cfd8e3;
   border-radius: 12px;
   overflow: hidden;
   background: #000;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.full-screen-video .video-next-button {
+  justify-self: start;
+}
+
+.full-screen-video .video-next-button button {
+  background: var(--palette-navy);
+  color: #fff;
+}
+
+.full-screen-video .video-next-button button:hover,
+.full-screen-video .video-next-button button:focus-visible {
+  background: #06283d;
+  color: #fff;
+}
+
+.full-screen-video .video-next-button button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 .full-screen-video .video-wrapper iframe,
