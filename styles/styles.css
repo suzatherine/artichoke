@@ -158,6 +158,41 @@ button:active {
   color: var(--palette-dark-green)
 }
 
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .shimmering {
+    display: inline-block;
+    background: linear-gradient(110deg, var(--palette-dark-green) 35%, #4c8069 50%, var(--palette-dark-green) 65%);
+    background-size: 250% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: shimmer 3s linear infinite;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+.breathing {
+  display: inline-block;
+  animation: breathe 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
 
 .chat-wrapper button:not(.voicenote-toggle),
 .chat-wrapper button:not(.voicenote-toggle):hover,
@@ -2835,6 +2870,11 @@ body:is(
 /* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
+  .shimmering,
+  .breathing {
+    animation: none;
+  }
+
   .neon-line,
   .neon-drift {
     animation: none !important;
