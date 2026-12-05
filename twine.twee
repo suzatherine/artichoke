@@ -899,7 +899,13 @@ setup.dreamJarDrag = () => {
         stage: 5,
         playCorrectAnswer: false
     },
-
+    codeword6: {
+        destinationPassage: "stage1-a",
+        eng: "LIBRARY",
+        cym: "LIBRARY",
+        stage: 1,
+        playCorrectAnswer: false
+    }
 }>>
 
 <<set $codewordsSecurityCheck to {
@@ -1685,6 +1691,49 @@ codeword11: {
 <div id="coderesult"></div>
 
 <<done>><<set $e to setup.addPlaceholder()>><</done>>
+
+:: stage1-a [nobr]
+<<set $prevPassage to $userchoices.landingPage>>
+<<set $passage to "stage1-a">>
+<<set $nextPassage to "stage1-video">>
+
+<div class="page-wrapper full-screen-landing login-bg bg page-background">
+<main class="entry-page-content">
+        <div class="hero-image">
+        <img src="assets/img/logo/LOGO.png"/>
+        </div>
+        <p>Welcome to the livestream for An Introduction to Local Libraries. 
+When you are ready to join the livestream click CONNECT.
+</p>
+        <<button "Connect">>
+            <<goto $nextPassage>>
+        <</button>>
+    </main>
+<<include "footer">>
+</div>    
+        
+:: stage1-video [nobr]
+
+<<set $prevPassage to "stage1-a">>
+<<set $passage to "stage1-video">>
+<<set $nextPassage to $userchoices.landingPage>>
+
+<div class="page-wrapper bg login-bg">
+    <<include "_templateFullScreenVideo">>
+</div>
+<<include "choose-video-language">>
+
+
+:: stage1-video-video-eng[nobr]
+/* VIDEO 1 */
+<iframe width='800px' height='450px' 
+      src="https://player.vimeo.com/video/1247583316?h=2442872fc5&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
+
+:: stage1-video-video-cym[nobr]
+/* VIDEO 1 */
+<iframe width='800px' height='450px' 
+      src="https://player.vimeo.com/video/1247583316?h=2442872fc5&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
+
 
 
 :: stage2-securityCheck-a [nobr]
