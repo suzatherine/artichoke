@@ -116,6 +116,7 @@
 
 .login-bg {
   background-image: url('../assets/img/bgs/01 LOGIN.jpg');
+  color: var(--palette-white);
 }
 
 .map-bg {
@@ -2055,7 +2056,6 @@ main.tutorials-menu {
   align-items: center;
   justify-items: center;
   text-align: center;
-  color: var(--palette-navy)
 }
 
 main.tutorials-menu > h2 {
