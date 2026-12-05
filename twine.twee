@@ -862,36 +862,42 @@ setup.dreamJarDrag = () => {
 <<include "futureFeet-questions">>
 
 :: codeword-storage [nobr]
+/* Set playCorrectAnswer to false to mute the confirmation sound for a codeword. */
 <<set $codewordsLanding to {
     codeword1: {
         destinationPassage:"stage2-securityCheck-a",
         eng: ["BEA", "BEE"],
         cym: "BEA",
-        stage: 2
+        stage: 2,
+        playCorrectAnswer: false
     }, 
     codeword2: {
         destinationPassage: "stage3-securityCheck-a",
         eng: "BFG", 
         cym: "BFG", 
-          stage: 3
+          stage: 3,
+        playCorrectAnswer: false
     },
     codeword3: {
         destinationPassage: "stage3-tutorials-menu",
         eng: "DREAMS", 
         cym: "DREAMS",
-        stage: 3
+        stage: 3,
+        playCorrectAnswer: false
     },
     codeword4: {
         destinationPassage: "stage4-video",
         eng: "DELIVERED", 
         cym: "DELIVERED",
-        stage: 4
+        stage: 4,
+        playCorrectAnswer: false
     },
     codeword5: {
         destinationPassage: "stage5-video",
         eng: "DREAM TEAM", 
         cym: "DREAM TEAM",
-        stage: 5    
+        stage: 5,
+        playCorrectAnswer: false
     },
 
 }>>
@@ -901,13 +907,15 @@ setup.dreamJarDrag = () => {
         startingPassage: "stage2-securityCheck-a",
         destinationPassage: "loadingBea",
         eng: "WHIZZPOPPER", 
-        cym: "WHIZZPOPPER"
+        cym: "WHIZZPOPPER",
+        playCorrectAnswer: true
     },
      codeword2: {
         startingPassage: "stage3-securityCheck-a",
         destinationPassage: "stage3-video",
         eng: "RUMPLEDUMPUS", 
-        cym: "RUMPLEDUMPUS"
+        cym: "RUMPLEDUMPUS",
+        playCorrectAnswer: true
     }
 }>>
 
@@ -916,26 +924,30 @@ setup.dreamJarDrag = () => {
         startingPassage: "stage2-intro-a",
         destinationPassage: "stage2-intro-b",
         eng: "YES", 
-        cym: "YES"
+        cym: "YES",
+        playCorrectAnswer: false
     }, 
      codeword2: {
         startingPassage: "stage2-exercise-dreamJar-a",
         destinationPassage: "stage2-exercise-dreamJar-b",
         eng: "JAR", 
-        cym: "JAR"
+        cym: "JAR",
+        playCorrectAnswer: false
     }, 
 
       codeword3: {
         startingPassage: "stage2-exercise-dreamJar-b",
         destinationPassage: "stage2-exercise-dreamJar-c",
         eng: "COLOURFUL", 
-        cym: "COLOURFUL"
+        cym: "COLOURFUL",
+        playCorrectAnswer: false
     }, 
     codeword4: {
         startingPassage: "stage2-exercise-dreamJar-d",
         destinationPassage: "stage2-exercise-dreamJar-outro",
         eng: "FILLED", 
-        cym: "FILLED"
+        cym: "FILLED",
+        playCorrectAnswer: false
     }, 
 }>>
 
@@ -944,61 +956,71 @@ setup.dreamJarDrag = () => {
         startingPassage: "stage3-tutorial1-g",
         destinationPassage: "stage3-tutorial1-h",
         eng: "DREAM", 
-        cym: "DREAM"
+        cym: "DREAM",
+        playCorrectAnswer: true
     }, 
     codeword2: {
         startingPassage: "stage3-tutorial2-b",
         destinationPassage: "stage3-tutorial2-c",
         eng: "MAPPED", 
-        cym: "MAPPED"
+        cym: "MAPPED",
+        playCorrectAnswer: false
     }, 
   codeword3: {
         startingPassage: "stage3-tutorial2-c",
         destinationPassage: "stage3-tutorial2-d",
         eng: "DOODLE", 
-        cym: "DOODLE"
+        cym: "DOODLE",
+        playCorrectAnswer: false
     }, 
 codeword4: {
         startingPassage: "stage3-tutorial2-e",
         destinationPassage: "stage3-tutorial2-e-2",
         eng: "POSTED", 
-        cym: "POSTED"
+        cym: "POSTED",
+        playCorrectAnswer: true
     }, 
 codeword5KS1: {
         startingPassage: "stage3-tutorial3-b",
         destinationPassage: "stage3-tutorial3-c",
         eng: "DREAMING", 
-        cym: "DREAMING"
+        cym: "DREAMING",
+        playCorrectAnswer: false
     }, 
 codeword5KS2: {
         startingPassage: "stage3-tutorial3-a",
         destinationPassage: "stage3-tutorial3-b",
         eng: "DREAMING", 
-        cym: "DREAMING"
+        cym: "DREAMING",
+        playCorrectAnswer: false
     }, 
 codeword6: {
         startingPassage: "stage3-tutorial3-c",
         destinationPassage: "stage3-tutorial3-d",
         eng: "FOOTSTEP", 
-        cym: "FOOTSTEP"
+        cym: "FOOTSTEP",
+        playCorrectAnswer: false
     }, 
 codeword7: {
         startingPassage: "stage3-tutorial3-d",
         destinationPassage: "stage3-tutorial3-e",
         eng: "LEAP", 
-        cym: "LEAP"
+        cym: "LEAP",
+        playCorrectAnswer: true
     }, 
 codeword10: {
         startingPassage: "stage3-submission-a",
         destinationPassage: "stage3-submission-b",
         eng: "BOOK", 
-        cym: "BOOK"
+        cym: "BOOK",
+        playCorrectAnswer: true
     }, 
 codeword11: {
         startingPassage: "stage3-submission-b",
         destinationPassage: "stage3-submission-c",
         eng: "READY", 
-        cym: "READY"
+        cym: "READY",
+        playCorrectAnswer: true
     }
 }>>
 
@@ -1515,7 +1537,7 @@ codeword11: {
             <<if $nextPassage isnot "">>
                  <<replace "#codeword-input-btn">>
                     <<type 70ms>> <span class="correct-label">Confirmed!</span><</type>>
-                    <<audio "correct-answer" "play">>
+                    <<if _entry.playCorrectAnswer isnot false>><<audio "correct-answer" "play">><</if>>
                 <</replace>>
                 <<set $userchoices.stage to _entry.stage>>
                 <<timed 3s>>
@@ -1567,7 +1589,7 @@ codeword11: {
             <</for>>
 
             <<if $nextPassage isnot "">>
-                <<audio "correct-answer" "play">>
+                <<if _entry.playCorrectAnswer isnot false>><<audio "correct-answer" "play">><</if>>
                 <<replace "#codeword-input-btn">>
                    <<type 70ms>> <span class="correct-label">Confirmed!</span><</type>>
                 <</replace>>
@@ -1629,7 +1651,7 @@ codeword11: {
             <<if $nextPassage isnot "">>
                 <<replace "#codeword-input-btn">>
                    <<type 70ms>> <span class="correct-label">Confirmed!</span><</type>>
-                    <<audio "correct-answer" "play">>
+                    <<if _entry.playCorrectAnswer isnot false>><<audio "correct-answer" "play">><</if>>
                 <</replace>>
 
                 <<timed 3s>>
