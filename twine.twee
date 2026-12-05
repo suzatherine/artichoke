@@ -3057,8 +3057,8 @@ Have you ever imagined a different version of your classroom, school or town?
 <<set $passage to "stage3-tutorials-menu">>
 <<set $nextPassage to "">>
 
-
-<main class="tutorials-menu login-bg bg">
+<div class="page-background login-bg bg page-background">
+<main class="tutorials-menu ">
 <h2>Pick a Dream Team video to complete</h2>
 <div class="bubble-grid" role="list">
     <div class="bubble-btn one" role="listitem">
@@ -3103,9 +3103,10 @@ Have you ever imagined a different version of your classroom, school or town?
            <<goto "stage3-video">>
         <</button>>
 </div>
-
 </main>
 <<include "footer">>
+</div>
+
 
 :: loading-tutorial [nobr]
 

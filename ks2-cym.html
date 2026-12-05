@@ -2725,8 +2725,8 @@ Have you ever imagined a different version of your classroom, school or town?
 &lt;&lt;set $passage to &quot;stage3-tutorials-menu&quot;&gt;&gt;
 &lt;&lt;set $nextPassage to &quot;&quot;&gt;&gt;
 
-
-&lt;main class=&quot;tutorials-menu login-bg bg&quot;&gt;
+&lt;div class=&quot;page-background login-bg bg page-background&quot;&gt;
+&lt;main class=&quot;tutorials-menu &quot;&gt;
 &lt;h2&gt;Pick a Dream Team video to complete&lt;/h2&gt;
 &lt;div class=&quot;bubble-grid&quot; role=&quot;list&quot;&gt;
     &lt;div class=&quot;bubble-btn one&quot; role=&quot;listitem&quot;&gt;
@@ -2771,9 +2771,9 @@ Have you ever imagined a different version of your classroom, school or town?
            &lt;&lt;goto &quot;stage3-video&quot;&gt;&gt;
         &lt;&lt;/button&gt;&gt;
 &lt;/div&gt;
-
 &lt;/main&gt;
-&lt;&lt;include &quot;footer&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="115" name="loading-tutorial" tags="nobr" position="600,1475" size="100,100">&lt;&lt;audio &quot;loading&quot; &quot;play&quot;&gt;&gt;
+&lt;&lt;include &quot;footer&quot;&gt;&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="115" name="loading-tutorial" tags="nobr" position="600,1475" size="100,100">&lt;&lt;audio &quot;loading&quot; &quot;play&quot;&gt;&gt;
     &lt;&lt;if $nextPassage is &quot;stage3-tutorial1-video&quot;&gt;&gt;
     &lt;div class=&quot;page-wrapper full-screen-landing connecting night-bg bg&quot;&gt;
         &lt;main class=&quot;main-content-center&quot;&gt;
