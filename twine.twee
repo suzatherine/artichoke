@@ -1819,14 +1819,14 @@ codeword11: {
     <</replace>>
 <</timed>>
 
-<<timed 3s>>
+<<timed 2s>>
     <<replace "#heroText">>
              <h2><<type 60ms>>Loading Bea...<</type>>
         </h2>
     <</replace>>
 <</timed>>
 
-   <<timed 6s>>
+   <<timed 4s>>
         <<goto "stage2-video">>
         <</timed>>
 

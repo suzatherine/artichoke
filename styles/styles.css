@@ -111,7 +111,7 @@
 }
 
 .cream-bg {
-  background-color: var(--palette-cream);
+   background-image: url('../assets/img/bgs/01 LOGIN.jpg');
   color:var(--palette-navy);
 }
 
