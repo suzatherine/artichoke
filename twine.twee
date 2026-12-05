@@ -5585,7 +5585,7 @@ Lorem Ipsum Welsh KS1
 :: stage3-tutorial3-d [nobr]
 <<set $prevPassage to "stage3-tutorial3-c">>
 <<set $passage to "stage3-tutorial3-d">>
-<<set $nextPassage to "stage3-tuttorial3-e">>
+<<set $nextPassage to "stage3-tutorial3-e">>
 <div class="future-bg bg page-background">
 <<include "_templateVideoChat">>
 </div>
