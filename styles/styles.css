@@ -2929,6 +2929,13 @@ main.entry-page-content {
   text-align: center;
 }
 
+#passage-stage1-a .entry-page-content > p {
+  width: 50%;
+  font-size: 3rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
 main.entry-page-content .codeinput {
   align-items: stretch;
 }

@@ -1702,9 +1702,8 @@ codeword11: {
         <div class="hero-image">
         <img src="assets/img/logo/LOGO.png"/>
         </div>
-        <p>Welcome to the livestream for An Introduction to Local Libraries. 
-When you are ready to join the livestream click CONNECT.
-</p>
+        <p>Welcome to the livestream for <em>An Introduction to Local Libraries.</em>
+      When you are ready to join the livestream click CONNECT.</p>
         <<button "Connect">>
             <<goto $nextPassage>>
         <</button>>
