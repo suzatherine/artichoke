@@ -1792,9 +1792,10 @@ codeword11: {
 
  <<audio "loading" "play">>
  <div class="page-wrapper full-screen-landing connecting bg login-bg" >
-     <main class="main-content-center">
-        <div class="connecting-image-wrapper">
-         <img src="assets/img/logo/LOGO.png" class="spinning" alt="logo"/>
+ <main class="main-content-center">
+        <div class="connecting-image-wrapper calling-bea">
+            <span class="calling-spinner" aria-hidden="true"></span>
+            <img src="assets/img/icons/BEA_ICON.png" class="calling-bea-img" alt="Bea"/>
          </div>
      <div class="hero-text" id="heroText">
    
@@ -1834,13 +1835,13 @@ codeword11: {
 :: stage2-video-video-eng[nobr]
 /* VIDEO 2: BEA ‘LIVE’ */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/1247583390?h=1995b9d791&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1'></iframe>
+      src='https://player.vimeo.com/video/1247583390?h=1995b9d791&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=0&amp;muted=0'></iframe>
 
 
 :: stage2-video-video-cym[nobr]
 /* VIDEO 2: BEA ‘LIVE’ */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 :: stage2-video-rewatch [nobr]
 <<set $prevPassage to "stage2-intro-b">>
