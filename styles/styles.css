@@ -1396,7 +1396,7 @@ input[type='text']::placeholder {
 /* Spinning logo for connecting passage */
 .spinning {
   display: inline-block;
-  animation: spin 2.2s ease-in-out infinite;
+  animation: spin 1.3s ease-in-out 3;
   will-change: transform;
 }
 
