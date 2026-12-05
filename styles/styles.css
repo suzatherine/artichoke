@@ -1017,6 +1017,14 @@ input[type='text']::placeholder {
   background: #eee;
 }
 
+.message-received button,
+.chat-wrapper .message-received .chat-button-link,
+.chat-wrapper .message-received button:not(.voicenote-toggle),
+.chat-wrapper .message-received button:not(.voicenote-toggle):is(:hover, :focus, :active) {
+  padding: 0.1rem 0.4rem;
+  border-radius: 10px;
+}
+
 /* Input / codeword */
 
 .chat-input-wrapper {
