@@ -1518,7 +1518,7 @@ codeword11: {
 
 
 :: entry-page-messages-eng [nobr]
-            <p class="yellow-welcome-text">Welcome</p>
+            <p class="yellow-welcome-text"><span class="alt-w">W</span>elcome</p>
             <p>To gain entry please enter the codeword from the Library Assistant</p>
           
 
@@ -2710,8 +2710,8 @@ Lorem Ipsum Welsh
     <img src="assets/img/icons/ICON1NIGHT_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Night-time<br />
-    Dreams
+    <span class="alt-ss10">N</span>ight-time<br />
+    <span class="alt-ss10">D</span>reams
   </h2>
   <p class="tablet-gothic">
     Where magical stories happen
@@ -2724,8 +2724,8 @@ Lorem Ipsum Welsh
     <img src="assets/img/icons/ICON1NIGHT_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Night-time<br />
-    Dreams
+    <span class="alt-ss10">N</span>ight-time<br />
+    <span class="alt-ss10">D</span>reams
   </h2>
   <p class="tablet-gothic">
     Have you had any silly night-time dreams recently? 
@@ -2738,8 +2738,8 @@ Lorem Ipsum Welsh
     <img src="assets/img/icons/ICON1NIGHT_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Night-time<br />
-    Dreams
+    <span class="alt-ss10">N</span>ight-time<br />
+    <span class="alt-ss10">D</span>reams
   </h2>
 
 :: day-dreamJar-label [nobr]
@@ -2748,9 +2748,9 @@ Lorem Ipsum Welsh
     <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
   </div>
   <h2>
-    Daydreams
+    <span class="alt-ss10">D</span>ay<span class="alt-ss10">D</span>reams
   </h2>
-  <p>
+  <p class="tablet-gothic">
 Where our imagination changes the world around us
   </p>
 </div>
@@ -2761,7 +2761,7 @@ Where our imagination changes the world around us
     <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
   </div>
   <h2>
-    Daydreams
+    <span class="alt-ss09">D</span>ay<span class="alt-ss09">D</span>reams
   </h2>
   <p class="tablet-gothic">
 Have you ever imagined a different version of your classroom, school or town?
@@ -2773,7 +2773,7 @@ Have you ever imagined a different version of your classroom, school or town?
     <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
   </div>
   <h2>
-    Daydreams
+    <span class="alt-ss10">D</span>ay<span class="alt-ss10">D</span>reams
   </h2>
 
 :: future-dreamJar-label [nobr]
@@ -2782,7 +2782,7 @@ Have you ever imagined a different version of your classroom, school or town?
     <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Future Dreams
+    Future <span class="alt-ss10">D</span>reams
   </h2>
   <p class="tablet-gothic">
     Where we dream of what we want to achieve
@@ -2795,7 +2795,7 @@ Have you ever imagined a different version of your classroom, school or town?
     <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Future Dreams
+    Future <span class="alt-ss10">D</span>reams
   </h2>
   <p class="tablet-gothic">
     Have you got any dreams for your future? 
@@ -2809,7 +2809,7 @@ Have you ever imagined a different version of your classroom, school or town?
     <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
   </div>
   <h2>
-    Future Dreams
+    Future <span class="alt-ss10">D</span>reams
   </h2>
 
 :: dreamJar-example [nobr]
@@ -3058,7 +3058,7 @@ Have you ever imagined a different version of your classroom, school or town?
 
 <div class="page-background login-bg bg page-background">
 <main class="tutorials-menu ">
-<h2>Pick a Dream Team video to complete</h2>
+<h2><span class="alt-ss10">P</span>ick a <span class="alt-ss10">D</span>ream <span class="alt-ss13">T</span>eam video to complete</h2>
 <div class="bubble-grid" role="list">
     <div class="bubble-btn one" role="listitem">
         <div class="bubble-link" id="bubble-link-1" >
@@ -4534,7 +4534,7 @@ Lorem Ipsum Welsh
 
 <<timed 0.1s>>
     <<replace "#videoWrapper">>
-        <h2 class="mapping-questions-title">MAPPING QUESTIONS</h2>
+        <h2 class="mapping-questions-title"><span class="alt-ss14">M</span>APPING <span class="alt-ss09">Q</span>UESTIONS</h2>
         <div id="mappingQuestionContent"></div>
     <</replace>>
 <</timed>>
@@ -5805,7 +5805,7 @@ And everyone goes further with a boost.
 
 <<timed 10s>>
     <<replace "#videoWrapper">>
-        <h2 class="pep-talk-title">PEP TALK</h2>
+        <h2 class="pep-talk-title"><span class="alt-ss10">P</span>EP <span class="alt-ss13">T</span>ALK</h2>
         <div id="pepTalkQuoteContent">
             <div class="accented-quote">
                 <span>You can do it because…</span>
@@ -5889,7 +5889,7 @@ And everyone goes further with a boost.
 
 <<timed 7s>>
     <<replace "#videoWrapper">>
-        <h2 class="pep-talk-title">PEP TALK</h2>
+        <h2 class="pep-talk-title"><span class="alt-ss10">P</span>EP <span class="alt-ss13">T</span>ALK</h2>
         <div id="pepTalkQuoteContent">
             <div class="accented-quote">
                 <span>You can reach your Future Dream because…</span>

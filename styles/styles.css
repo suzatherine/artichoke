@@ -540,6 +540,31 @@ a:hover {
   font-size: 2.4rem;
 }
 
+.alt-ss06 {
+  font-feature-settings: "ss06";
+  font-variant-alternates: stylistic(ss06);
+}
+
+.alt-ss09 {
+  font-feature-settings: "ss09";
+  font-variant-alternates: stylistic(ss09);
+}
+
+.alt-ss10 {
+  font-feature-settings: "ss10";
+  font-variant-alternates: stylistic(ss10);
+}
+
+.alt-ss13 {
+  font-feature-settings: "ss13";
+  font-variant-alternates: stylistic(ss13);
+}
+
+.alt-ss14 {
+  font-feature-settings: "ss14";
+  font-variant-alternates: stylistic(ss14);
+}
+
 .secondary-white-text{
   font-family: var(--font-headings);
   color: var(--palette-offwhite);
@@ -1792,7 +1817,7 @@ input[type='text']::placeholder {
   box-sizing: border-box;
   padding: 19px 8px 4px;
   border-radius: 20px;
-  overflow: hidden;
+  overflow: visible;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1840,6 +1865,19 @@ input[type='text']::placeholder {
   justify-content: center;
   padding: 0;
   margin-bottom: 0.5rem;
+  border-radius: 0;
+  overflow: visible;
+  clip-path: none;
+}
+
+.dreams__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 0;
+  overflow: visible;
+  clip-path: none;
 }
 
 .bubble-btn:focus img {
@@ -2153,6 +2191,16 @@ main.tutorials-menu .tutorial-complete-btns a > span {
 main.tutorials-menu .bubble-link img {
   max-width: 100%;
   height: auto;
+}
+
+main.tutorials-menu .bubble-link .dreams__icon img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 0;
+  overflow: visible;
+  clip-path: none;
 }
 
 main.tutorials-menu > .tutorial-complete {
@@ -2508,7 +2556,7 @@ body:is(
 
 .accented-quote,
 .mapping-question {
-  font-family: var(--font-headings), sans-serif;
+  font-family: var(--font-body), sans-serif;
   display: flex;
   flex-direction: column;
   max-width: 80%;
