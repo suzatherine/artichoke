@@ -1992,7 +1992,16 @@ Lorem Ipsum Welsh
             <span>I’ve uploaded a copy of the BFG’s letter to us <a class="chat-button-link" href="assets/img/letter/letter.jpg" target="_blank" rel="noopener noreferrer">here</a> as well - if you want to read it again together.</span>
         </div>
         <</append>>
-    <</timed>>    
+    <</timed>> 
+    <<timed 4s>>
+    <<append "#chatHistory">>
+         <div class="chat-image">
+            <a href="assets/img/letter/letter.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="assets/img/letter/letter.jpg" alt="BFG Letter">
+            </a>
+        </div>
+        <</append>>
+    <</timed>>     
 
 <<timed 6s>>
     <<append "#chatHistory">>

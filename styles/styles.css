@@ -988,6 +988,42 @@ input[type='text']::placeholder {
   margin-bottom: 1rem;
 }
 
+.chat-image {
+  display: flex;
+  justify-content: left;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+}
+
+.chat-image a {
+  position: relative;
+  display: block;
+  max-width: 20%;
+  overflow: hidden;
+}
+
+.chat-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.chat-image a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.65) 50%, transparent 65%);
+  background-size: 250% 100%;
+  animation: chat-image-shimmer 3s ease-in-out infinite;
+}
+
+@keyframes chat-image-shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+
 #chatHistory > .voicenote {
   display: flex;
   justify-content: center;
@@ -2952,6 +2988,11 @@ body:is(
 /* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
+  .chat-image a::after {
+    animation: none;
+    background: none;
+  }
+
   .shimmering,
   .breathing {
     animation: none;
