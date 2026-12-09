@@ -104,7 +104,12 @@ var LZString={_keyStr:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz01234
 
 @import url("styles/generics.css");
 @import url("styles/removetwinestyles.css");
-@import url("styles/styles.css");</style><script role="script" id="twine-user-script" type="text/twine-javascript">/* twine-user-script #1: "UserScript" */
+@import url("styles/styles.css");
+
+.large-button button {
+    padding: 20px 40px !important;
+    font-size: 24px !important;
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript">/* twine-user-script #1: "UserScript" */
 /* twine-user-script #2: "Story JavaScript" */
 $('#ui-bar').remove();
 $(document.head).find('#style-ui-bar').remove();
@@ -1667,11 +1672,13 @@ codeword11: {
         &lt;div class=&quot;hero-image&quot;&gt;
         &lt;img src=&quot;assets/img/logo/LOGO.png&quot;/&gt;
         &lt;/div&gt;
-        &lt;p&gt;Welcome to the livestream for &lt;em&gt;An Introduction to Local Libraries.&lt;/em&gt;
-      When you are ready to join the livestream click CONNECT.&lt;/p&gt;
-        &lt;&lt;button &quot;Connect&quot;&gt;&gt;
-            &lt;&lt;goto $nextPassage&gt;&gt;
-        &lt;&lt;/button&gt;&gt;
+        &lt;p&gt;Welcome to the livestream for &lt;em&gt;An Introduction to Local Libraries.&lt;/em&gt;&lt;/p&gt;
+      &lt;p&gt;When you are ready to join the livestream click CONNECT.&lt;/p&gt;
+        &lt;div class=&quot;large-button&quot; style=&quot;text-align: center;&quot;&gt;
+            &lt;&lt;button &quot;Connect&quot;&gt;&gt;
+                &lt;&lt;goto $nextPassage&gt;&gt;
+            &lt;&lt;/button&gt;&gt;
+        &lt;/div&gt;
     &lt;/main&gt;
 &lt;&lt;include &quot;footer&quot;&gt;&gt;
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="36" name="stage1-video" tags="nobr" position="725,475" size="100,100">&lt;&lt;set $prevPassage to &quot;stage1-a&quot;&gt;&gt;

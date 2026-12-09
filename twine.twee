@@ -20,6 +20,11 @@ Artichoke Templating
 @import url("styles/generics.css");
 @import url("styles/removetwinestyles.css");
 @import url("styles/styles.css");
+
+.large-button button {
+    padding: 20px 40px !important;
+    font-size: 24px !important;
+}
 :: UserScript [script]
 
 :: Story JavaScript [script]
@@ -1703,11 +1708,13 @@ codeword11: {
         <div class="hero-image">
         <img src="assets/img/logo/LOGO.png"/>
         </div>
-        <p>Welcome to the livestream for <em>An Introduction to Local Libraries.</em>
-      When you are ready to join the livestream click CONNECT.</p>
-        <<button "Connect">>
-            <<goto $nextPassage>>
-        <</button>>
+        <p>Welcome to the livestream for <em>An Introduction to Local Libraries.</em></p>
+      <p>When you are ready to join the livestream click CONNECT.</p>
+        <div class="large-button" style="text-align: center;">
+            <<button "Connect">>
+                <<goto $nextPassage>>
+            <</button>>
+        </div>
     </main>
 <<include "footer">>
 </div>    
