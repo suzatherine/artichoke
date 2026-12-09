@@ -565,6 +565,10 @@ a:hover {
   font-feature-settings: "ss14";
   font-variant-alternates: stylistic(ss14);
 }
+.alt-ss17 {
+  font-feature-settings: "ss17";
+  font-variant-alternates: stylistic(ss17);
+}
 
 .secondary-white-text{
   font-family: var(--font-headings);

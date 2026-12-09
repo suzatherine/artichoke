@@ -5797,7 +5797,7 @@ And everyone goes further with a boost.
 
 <<timed 10s>>
     <<replace "#videoWrapper">>
-        <h2 class="pep-talk-title"><span class="alt-ss10">P</span>EP <span class="alt-ss13">T</span>ALK</h2>
+        <h2 class="pep-talk-title"><span class="alt-ss10">P</span><span class="alt-ss17">EP </span><span class="alt-ss13">T</span>A<span class="alt-ss06">L</span>K</h2>
         <div id="pepTalkQuoteContent">
             <div class="accented-quote">
                 <span>You can do it because…</span>
@@ -5881,7 +5881,7 @@ And everyone goes further with a boost.
 
 <<timed 7s>>
     <<replace "#videoWrapper">>
-        <h2 class="pep-talk-title"><span class="alt-ss10">P</span>EP <span class="alt-ss13">T</span>ALK</h2>
+             <h2 class="pep-talk-title"><span class="alt-ss10">P</span><span class="alt-ss17">EP </span><span class="alt-ss13">T</span>A<span class="alt-ss06">L</span>K</h2>
         <div id="pepTalkQuoteContent">
             <div class="accented-quote">
                 <span>You can reach your Future Dream because…</span>
