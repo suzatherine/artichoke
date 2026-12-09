@@ -4734,8 +4734,9 @@ Lorem Ipsum Welsh
         <<replace "#chatInputWrapper">><</replace>>
         <<replace "#videoWrapper">>
              <h1>What could be added or changed in this place to make everyone in it happier?</h1>
-             <img src="assets/img/imgs/DOODLE.gif" alt="doodle">
-            <<run setup.startScribbleTimer()>>
+          <iframe width='800px' height='450px' 
+      src="https://player.vimeo.com/video/1253660828?h=acf3042487&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;loop=1"></iframe>
+<<run setup.startScribbleTimer()>>
         <</replace>>
 
         <<timed 120s>>
