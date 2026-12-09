@@ -3,6 +3,7 @@
 :root {
   /* Palette added from user-supplied values */
   --palette-swashboggling: #FFF0CC;
+  --palette-pale-blue: #a5d1f1; 
   --palette-yellow: #F7E139;
   --palette-cream: #F0EBE2;
   --palette-ocre: #F7C439;
@@ -782,7 +783,7 @@ input[type='text']::placeholder {
 
 #chatHistory {
   border-radius: 20px;
-  background: var(--palette-swashboggling);
+  background: var(--palette-pale-blue);
   padding-top: 10px;
   margin-right: 10px;
   margin-left: 10px;
