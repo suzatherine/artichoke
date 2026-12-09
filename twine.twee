@@ -4273,7 +4273,7 @@ Lorem Ipsum Welsh
 </div>
 <<timed 0.1s>>
    <<replace "#pageName">>
-    <h2>Day Dreams</h2>
+    <h2>Daydreams</h2>
     <</replace>>
 <</timed>>
 <<include "choose-messages-language">>
@@ -4645,7 +4645,7 @@ Lorem Ipsum Welsh
 </div>
 <<timed 0.1s>>
    <<replace "#pageName">>
-    <h2>Day Dreams</h2>
+    <h2>Daydreams</h2>
     <</replace>>
 <</timed>>
 <<include "choose-messages-language">>
@@ -4784,7 +4784,7 @@ Lorem Ipsum Welsh
 <<include "_templateVideoChat">>
 <<timed 0.1s>>
    <<replace "#pageName">>
-    <h2>Day Dreams</h2>
+    <h2>Daydreams</h2>
     <</replace>>
 <</timed>>
 <<include "choose-messages-language-ks-specific">>
@@ -4991,7 +4991,7 @@ Lorem Ipsum Welsh KS2
 </div>
 <<timed 0.1s>>
    <<replace "#pageName">>
-    <h2>Day Dreams</h2>
+    <h2>Daydreams</h2>
     <</replace>>
 <</timed>>
 <<include "choose-messages-language-ks-specific">>
