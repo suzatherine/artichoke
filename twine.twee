@@ -5166,11 +5166,6 @@ Lorem Ipsum Welsh KS2
 <div class="future-bg bg page-wrapper">
     <<include "_templateFullScreenChat">>
 </div>
-<<timed 0.1s>>
-   <<replace "#pageName">>
-    <h2>Future Dreams</h2>
-    <</replace>>
-<</timed>>
 <<include "choose-messages-language-ks-specific">>
 
 
@@ -5291,11 +5286,6 @@ Lorem Ipsum Welsh
     <<include "_templateVideoChat">>
 </div>
 
-<<timed 0.1s>>
-   <<replace "#pageName">>
-    <h2>Future Dreams</h2>
-    <</replace>>
-<</timed>>
 <<set $futureFeetQuestionIndex = 0>>
 <<set $futureFeetMessagesShown = []>>
 <<include "choose-messages-language-ks-specific">>
@@ -5628,12 +5618,6 @@ Lorem Ipsum Welsh KS1
 <div class="future-bg bg page-background">
 <<include "_templateVideoChat">>
 </div>
-
-<<timed 0.1s>>
-   <<replace "#pageName">>
-    <h2>Future Dreams</h2>
-    <</replace>>
-<</timed>>
    
 <<include "choose-messages-language-ks-specific">>
 
@@ -5775,11 +5759,7 @@ Lorem Ipsum Welsh KS2
 <div class="future-bg bg page-background">
     <<include "_templateVideoChat">>
 </div>
-<<timed 0.1s>>
-    <<replace "#pageName">>
-        <h2>Future Dreams</h2>
-    <</replace>>
-<</timed>>
+
 <<include "choose-messages-language-ks-specific">>
 
 :: stage3-tutorial3-e-messages-eng-ks1 [nobr]
