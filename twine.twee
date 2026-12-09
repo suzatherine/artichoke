@@ -4772,7 +4772,7 @@ Lorem Ipsum Welsh
 Lorem Ipsum Welsh
 
 :: day-dreamers-guide-img [nobr]
-<img src="assets/img/dream-guide.png" alt="Day Dreamers Guide">
+<img src="assets/img/dream-guide.png" alt="Day Dreamers Guide" style="height: 100vh; width: auto; max-width: 100%; object-fit: contain; padding: 4rem 2rem 2rem 2rem; box-sizing: border-box;">
 
 :: stage3-tutorial2-e [nobr]
 <<set $prevPassage to "stage3-tutorial2-d">>
