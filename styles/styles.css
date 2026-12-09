@@ -2094,17 +2094,9 @@ input[type='text']::placeholder {
   flex: none;
   width: 100%;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  background-color: var(--palette-swashboggling);
 }
 
-.dream-jar-label.placed[data-jar='night'] {
-  background-color: var(--palette-sky);
-}
-.dream-jar-label.placed[data-jar='day'] {
-  background-color: var(--palette-pink);
-}
-.dream-jar-label.placed[data-jar='future'] {
-  background-color: #e1a15d;
-}
 
 .dream-jar-label.wrong {
   animation: dream-jar-shake 0.4s;

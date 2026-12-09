@@ -2762,10 +2762,10 @@ Lorem Ipsum Welsh
 :: day-dreamJar-label [nobr]
 <div class="dreams day-dreams">
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="daytime icon" />
   </div>
   <h2>
-    <span class="alt-ss10">D</span>ay<span class="alt-ss10">D</span>reams
+    <span class="alt-ss10">D</span>aydreams
   </h2>
   <p class="tablet-gothic">
 Where our imagination changes the world around us
@@ -2775,10 +2775,10 @@ Where our imagination changes the world around us
 :: day-dreamJar-label-question [nobr]
 <div class="dreams day-dreams">
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="daytime icon" />
   </div>
   <h2>
-    <span class="alt-ss09">D</span>ay<span class="alt-ss09">D</span>reams
+    <span class="alt-ss09">D</span>aydreams
   </h2>
   <p class="tablet-gothic">
 Have you ever imagined a different version of your classroom, school or town?
@@ -2787,7 +2787,7 @@ Have you ever imagined a different version of your classroom, school or town?
 
 :: day-dreamJar-label-small [nobr]
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON2DAY_NAVY.png" alt="daytime icon" />
   </div>
   <h2>
     <span class="alt-ss10">D</span>ay<span class="alt-ss10">D</span>reams
@@ -2796,7 +2796,7 @@ Have you ever imagined a different version of your classroom, school or town?
 :: future-dreamJar-label [nobr]
 <div class="dreams future-dreams">
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="future icon" />
   </div>
   <h2>
     Future <span class="alt-ss10">D</span>reams
@@ -2809,7 +2809,7 @@ Have you ever imagined a different version of your classroom, school or town?
 :: future-dreamJar-label-question [nobr]
 <div class="dreams future-dreams">
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="future icon" />
   </div>
   <h2>
     Future <span class="alt-ss10">D</span>reams
@@ -2823,7 +2823,7 @@ Have you ever imagined a different version of your classroom, school or town?
 :: future-dreamJar-label-small [nobr]
 
   <div class="dreams__icon">
-    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="nighttime icon" />
+    <img src="assets/img/icons/ICON3FUTURE_WHITE.png" alt="future icon" />
   </div>
   <h2>
     Future <span class="alt-ss10">D</span>reams
