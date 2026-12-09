@@ -148,6 +148,10 @@
   color: var(--palette-navy);
 }
 
+.menu-bg {
+  background-image: url('../assets/img/bgs/07 MENU.png');
+}
+
 .bg {
   background-size: cover;
   background-position: center;
@@ -178,11 +182,22 @@ button,
   width: fit-content;
 }
 
+.fantastic-button {
+  font-family: 'Fantastic Mr Font', sans-serif !important;
+}
+
 button:hover,
 button:focus,
 button:active {
   background-color: var(--button-hover-color);
   color: var(black);
+}
+
+div[style*="padding: 20px"] button {
+  padding: 1.5rem 3rem !important;
+  font-size: 2.8rem !important;
+  font-family: 'Fantastic Mr Font', sans-serif !important;
+  border-radius: 40px !important;
 }
 
 .bolder{
@@ -1515,6 +1530,8 @@ input[type='text']::placeholder {
   font-size: 1.3rem;
   text-align: center;
   text-shadow: 0 1px 0 rgba(255, 255, 255, 0.25);
+  width: 280px;
+  height: 280px;
 
   transition:
     transform 0.18s cubic-bezier(0.2, 0.9, 0.2, 1),
