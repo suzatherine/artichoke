@@ -4545,7 +4545,7 @@ Lorem Ipsum Welsh
 
 <<timed 0.1s>>
     <<replace "#videoWrapper">>
-        <h2 class="mapping-questions-title"><span class="alt-ss14">M</span>APPING <span class="alt-ss09">Q</span>UESTIONS</h2>
+        <h2 class="mapping-questions-title"><span class="alt-ss14">M</span><span class="alt-ss06">A</span>PPING <span class="alt-ss09">Q</span>UESTION<span class="alt-ss06">S</span></h2>
         <div id="mappingQuestionContent"></div>
     <</replace>>
 <</timed>>
