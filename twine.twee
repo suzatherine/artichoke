@@ -905,6 +905,13 @@ setup.dreamJarDrag = () => {
         cym: "LIBRARY",
         stage: 1,
         playCorrectAnswer: false
+    },
+    codeword7: {
+        destinationPassage: "stage3-submission-call-bea",
+        eng: "SEND",
+        cym: "SEND",
+        stage: 3,
+        playCorrectAnswer: false
     }
 }>>
 
@@ -1504,12 +1511,6 @@ codeword11: {
            <</if>>
             </div>    
                 <<include "codeword-landing">>
-                </div>
-                <div class="tutorial-complete">
-                    <<button "Send dreams to The BFG →">>
-                        <<set $userchoices.stage to 3>>
-                        <<goto "stage3-submission-call-bea">>
-                    <</button>>
                 </div>
       </main>
             <<include "footer">>
