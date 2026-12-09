@@ -4157,7 +4157,7 @@ Lorem Ipsum Welsh KS2
 <<timed 21s>>
     <<replace "#videoWrapper">>
         <div class="accented-quote">
-            <span>What else could come out of the box?</span>
+            <span style="font-family: 'Fantastic Mr Font', sans-serif;">What else could come out of the box?</span>
         </div>
     <</replace>>
 <</timed>>
