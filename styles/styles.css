@@ -2051,7 +2051,7 @@ input[type='text']::placeholder {
 .dream-jar-label {
   flex: 1;
   max-width: 220px;
-  height: fit-content;
+  height: 120px;
   padding: 0.8rem;
   box-sizing: border-box;
   border-radius: 8px;
@@ -2066,6 +2066,9 @@ input[type='text']::placeholder {
   touch-action: none;
   transition: box-shadow 0.15s ease;
   background-color: var(--palette-light-grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .label-one {
