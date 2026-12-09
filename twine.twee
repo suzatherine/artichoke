@@ -3106,12 +3106,6 @@ Have you ever imagined a different version of your classroom, school or town?
 <</button>>
 </div>
 
-<div class="tutorial-options">
-        <p>If you want to rewatch my video transmission then click here</p>
-        <<button "Rewatch">>
-           <<goto "stage3-video">>
-        <</button>>
-</div>
 </main>
 <<include "footer">>
 </div>
