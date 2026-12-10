@@ -2177,31 +2177,31 @@ Lorem Ipsum Welsh
 :: stage2-BFGRecap-vn-triggered-content-eng [nobr]
 <<timed 2s>>
     <<append "#videoWrapper">>
-        <p>So, there’s a little girl called Sophie, who meets the BFG - BFG stands for Big Friendly Giant. The BFG collects and delivers good dreams to children with a special dream-blower trumpet. </p>
+        <p class="recap">So, there’s a little girl called <span class="alt-ss06">S</span>ophie, who meets the BFG - BFG stands for Big Friendly Giant. The BFG collects and delivers good dreams to children with a special dream-blower trumpet. </p>
     <</append>>
 <</timed>>
 
 <<timed 16s>>
     <<append "#videoWrapper">>
-        <p>The BFG carries Sophie off to a faraway Giant Country and there are other giants there. However, unlike the 9 other terrifying and enormous giants who eat humans, the BFG lives on Snozzcumbers. Remember the smell on the letter? </p>
+       <p class="recap">The BFG carries Sophie off to a faraway Giant Country and there are other giants there. <span class="alt-ss01">H</span>owever, unlike the 9 other terrifying and enormous giants who eat humans, the BFG lives on <span class="alt-ss06">S</span>nozzcumbers. <span class="alt-ss06">R</span>emember the smell on the letter? </p>
     <</append>>
 <</timed>>
 
 <<timed 31s>>
     <<append "#videoWrapper">>
-        <p>Sophie and the BFG become friends and the BFG takes Sophie to see Dream Country, the home of all the dreams! Here she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream Jars! </p>
+        <p class="recap"><span class="alt-ss06">S</span>ophie and the BFG become friends and the BFG takes <span class="alt-ss06">S</span>ophie to see Dream Country, the home of all the dreams! <span class="alt-ss01">H</span>ere she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream <span class="alt-ss06">J</span>ars! </p>
     <</append>>
 <</timed>>
 
 <<timed 45s>>
     <<append "#videoWrapper">>
-        <p>However, one night the human-eating giants are planning to go eat people, so the BFG and Sophie hatch a brave plan to stop them by delivering a special dream to the Queen (yes the Queen!) that will help prove the existence of Giants and show her their horrible plan. When the Queen wakes up, Sophie is in her bedroom and The Queen realises her dream was actually true, and Sophie introduces the Queen to the BFG. </p>
+        <p class="recap">However, one night the human-eating giants are planning to go eat people, so the BFG and Sophie hatch a brave plan to stop them by delivering a special dream to the <span class="alt-ss06">Q</span>ueen (yes the <span class="alt-ss06">Q</span>ueen!) that will help prove the existence of Giants and show her their horrible plan. <span class="alt-ss06">W</span>hen the <span class="alt-ss06">Q</span>ueen wakes up, <span class="alt-ss06">S</span>ophie is in her bedroom and The <span class="alt-ss06">Q</span>ueen realises her dream was actually true, and <span class="alt-ss06">S</span>ophie introduces the <span class="alt-ss06">Q</span>ueen to the BFG. </p>
     <</append>>
 <</timed>>
 
-<<timed 74s>>
+<<timed 72s>>
     <<append "#videoWrapper">>
-        <p>After talking with the BFG, The Queen agrees to help and, with the support of the army, the BFG and Sophie travel back to Giant Country and capture the man-eating giants with helicopters. The giants are taken away and the BFG is given a special title from the Queen - the ‘Royal Dream-Blower’. </p>
+        <p class="recap"><span class="alt-ss06">A</span>fter talking with the BFG, The <span class="alt-ss06">Q</span>ueen agrees to help and, with the support of the army, the BFG and <span class="alt-ss06">S</span>ophie travel back to Giant Country and capture the man-eating giants with helicopters. The giants are taken away and the BFG is given a special title from the <span class="alt-ss06">Q</span>ueen - the ‘<span class="alt-ss06">R</span>oyal <span class="alt-ss09">D</span>ream-<span class="alt-ss10">B</span>lower’. </p>
      <</append>>
 <</timed>>
 
