@@ -1900,13 +1900,13 @@ codeword11: {
 :: stage2-video-video-eng[nobr]
 /* VIDEO 2: BEA ‘LIVE’ */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/1247583390?h=1995b9d791&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=0&amp;muted=0'></iframe>
+      src='https://player.vimeo.com/video/1247583390?h=1995b9d791&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 
 :: stage2-video-video-cym[nobr]
 /* VIDEO 2: BEA ‘LIVE’ */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583390?h=1995b9d791&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 :: stage2-video-rewatch [nobr]
 <<set $prevPassage to "stage2-intro-b">>
@@ -1923,7 +1923,7 @@ codeword11: {
 :: stage2-video-rewatch-video-cym[nobr]
 /* VIDEO 2: BEA ‘LIVE’ */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583316?h=2442872fc5&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 :: stage2-intro-a [nobr]
 <<set $prevPassage to "stage2-video">>
@@ -3075,12 +3075,12 @@ Have you ever imagined a different version of your classroom, school or town?
 :: stage3-video-video-eng [nobr]
 /* VIDEO 3 */
 <iframe width='800px' height='450px' 
-      src="https://player.vimeo.com/video/1247583317?h=5d3ff62cb9&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1"></iframe>
+      src="https://player.vimeo.com/video/1247583316?h=2442872fc5&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
 
 :: stage3-video-video-cym [nobr]
 /* VIDEO 3 */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583316?h=2442872fc5&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 
 :: loading-tutorial-menu [nobr]
@@ -3202,7 +3202,7 @@ Have you ever imagined a different version of your classroom, school or town?
 :: stage3-tutorial1-video-video-cym [nobr]
 /* VIDEO 4  */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583452?h=47c1f33aee&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 :: stage3-tutorial1-pictures-container-ks1 [nobr]
 <<if $passage is "stage3-tutorial1-b">>
@@ -4291,7 +4291,7 @@ Lorem Ipsum Welsh
 :: stage3-tutorial2-video-video-cym [nobr]
 /* VIDEO 5  */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583315?h=c4ec464d2c&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 :: stage3-tutorial2-a [nobr]
 <<set $prevPassage to "stage3-tutorial2-video">>
@@ -4763,6 +4763,7 @@ Lorem Ipsum Welsh
         <<replace "#chatInputWrapper">><</replace>>
         <<replace "#videoWrapper">>
              <h1>What could be added or changed in this place to make everyone in it happier?</h1>
+             /* VIDEO 9 */
           <iframe width='800px' height='450px' 
       src="https://player.vimeo.com/video/1253660828?h=acf3042487&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;loop=1"></iframe>
 <<run setup.startScribbleTimer()>>
@@ -5185,7 +5186,7 @@ Lorem Ipsum Welsh KS2
 :: stage3-tutorial3-video-video-cym [nobr]
 /* VIDEO 6 */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583775?h=839eaa981d&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 
 :: stage3-tutorial3-a [nobr]
@@ -6080,14 +6081,14 @@ Lorem Ipsum Welsh
 <<addclass "body" "submission-gradient">>
 
 :: stage3-submission-video-video-eng[nobr]    
-/* Video 7 -  SUBMISSION */
+/* VIDEO 7 -  SUBMISSION */
 <iframe width='800px' height='450px' 
-      src="https://player.vimeo.com/video/1247583865?h=16352b52ae&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1"></iframe>
+      src="https://player.vimeo.com/video/1247583865?h=16352b52ae&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
 
 :: stage3-submission-video-video-cym[nobr]
-/* Video 7 -  SUBMISSION */
+/* VIDEO 7 -  SUBMISSION */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247583865?h=16352b52ae&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 
 
@@ -6324,7 +6325,7 @@ Lorem ipsum welsh
 :: stage4-video-video-eng[nobr]
 /* VIDEO 8 */
 <iframe width='800px' height='450px' 
-      src="https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1"></iframe>
+      src="https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
 
   <<button "Replay">>
          <<goto $passage>>
@@ -6334,7 +6335,7 @@ Lorem ipsum welsh
 :: stage4-video-video-cym[nobr]
 /* VIDEO 8 */
 <iframe width='800px' height='450px' 
-      src='https://player.vimeo.com/video/938105229?h=afecc81d56&amp;badge=0&amp;autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
+      src='https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
 <<button "Replay">>
         <<goto $passage>>
