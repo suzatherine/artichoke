@@ -2864,40 +2864,56 @@ Have you ever imagined a different version of your classroom, school or town?
 <div class="dreamjar-example">
 
 <<timed 1s>>
-<<include "night-time-dreamJar-label">>
+<<include "nightJar">>
 
 <</timed>>
 
 <<timed 3s>>
-<<include "day-dreamJar-label">>
+<<include "dayJar">>
 
 
 <</timed>>
 
 <<timed 5s>>
-<<include "future-dreamJar-label">>
+<<include "futureJar">>
 
 <</timed>>
 
 </div>
 
+:: nightJar [nobr]
 
-:: dreamJar-drag [nobr]
-<div id="dream-jar-draggable-activity">
-    <div id="dream-jars">
-        <div class="dream-jar-item" data-jar="night">
+  <div class="dream-jar-item" data-jar="night">
             <img class="dream-jar-image" src="assets/img/imgs/JARBG1.png" alt="Dream jar">
             <div class="dream-jar-slot"></div>    
-        </div>
-        <div class="dream-jar-item" data-jar="day">
+    </div>
+
+:: dayJar [nobr]
+
+  <div class="dream-jar-item" data-jar="day">
             <img class="dream-jar-image" src="assets/img/imgs/JARBG2.png" alt="Dream jar">
             <div class="dream-jar-slot"></div>
         </div>
-        <div class="dream-jar-item" data-jar="future">
+
+:: futureJar [nobr]
+
+  <div class="dream-jar-item" data-jar="future">
             <img class="dream-jar-image" src="assets/img/imgs/JARBG3.png" alt="Dream jar">
             <div class="dream-jar-slot"></div>
         </div>
+
+:: dreamJars [nobr]
+
+    <div id="dream-jars">
+        <<include "nightJar">>
+        <<include "dayJar">>
+        <<include "futureJar">>
     </div>
+
+
+:: dreamJar-drag [nobr]
+<div id="dream-jar-draggable-activity">
+    <<include "dreamJars">>
     <div id="dream-jar-draggable-labels-container">
         <div id="dream-label-draggable-one" class="dream-jar-label " data-jar="day">Dreaming your classroom is made of jelly.</div>
         <div id="dream-label-draggable-two" class="dream-jar-label" data-jar="night">Dreaming you are flying like a bird.</div>
