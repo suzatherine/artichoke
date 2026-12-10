@@ -1756,7 +1756,7 @@ codeword11: {
 <<timed 1s>> 
      <<append "#chatHistory">>
          <div class="message-received">
-        <span>Sorry - I need to confirm you are real.<br><br></span>
+        <span>Sorry - I need to confirm you are real.</span>
         </div>
         <</append>>
     <</timed>>
@@ -1997,7 +1997,7 @@ Lorem Ipsum Welsh
 <<timed 4s>>
     <<append "#chatHistory">>
          <div class="message-received">
-            <span>I’ve uploaded a copy of the BFG’s letter to us <a class="chat-button-link" href="assets/img/letter/letter.jpg" target="_blank" rel="noopener noreferrer">here</a> as well - if you want to read it again together.</span>
+            <span>I’ve uploaded a copy of the BFG’s letter to us here as well - if you want to read it again together.</span>
         </div>
         <</append>>
     <</timed>> 
@@ -2168,7 +2168,7 @@ Lorem Ipsum Welsh
 
 <p>The BFG carries Sophie off to a faraway Giant Country and there are other giants there. However, unlike the 9 other terrifying and enormous giants who eat humans, the BFG lives on Snozzcumbers. Remember the smell on the letter? </p>
 
-<p>Sophie and the BFG become friends and the BFG takes Sophie to see Dream Country, the home of all the dreams! Here she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream Jars! </p>
+<p>Sophie and the BFG become friends and the BFG takes Sophie to see Dream Country, the home of all the dreams! Here, she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream Jars! </p>
 
 <p>However, one night the human-eating giants are planning to go eat people, so the BFG and Sophie hatch a brave plan to stop them by delivering a special dream to the Queen (yes the Queen!) that will help prove the existence of Giants and show her their horrible plan. When the Queen wakes up, Sophie is in her bedroom and The Queen realises her dream was actually true, and Sophie introduces the Queen to the BFG. </p>
 
@@ -2189,7 +2189,7 @@ Lorem Ipsum Welsh
 
 <<timed 31s>>
     <<append "#videoWrapper">>
-        <p class="recap"><span class="alt-ss06">S</span>ophie and the BFG become friends and the BFG takes <span class="alt-ss06">S</span>ophie to see Dream Country, the home of all the dreams! <span class="alt-ss01">H</span>ere she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream <span class="alt-ss06">J</span>ars! </p>
+        <p class="recap"><span class="alt-ss06">S</span>ophie and the BFG become friends and the BFG takes <span class="alt-ss06">S</span>ophie to see Dream Country, the home of all the dreams! <span class="alt-ss01">H</span>ere, she learns about Dreams and they collect some, in the BFG’s net, and then put them into the BFG’s Dream <span class="alt-ss06">J</span>ars! </p>
     <</append>>
 <</timed>>
 
@@ -2273,7 +2273,7 @@ Lorem Ipsum Welsh
 <<timed 7s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>I’ve sent over some templates we have here in the Library portal or you can use real jars if you’d like.
+        <span>I’ve sent over some templates we have here in the Library portal, or you can use real jars if you’d like.
 </span>
         </div>
         <</append>>
@@ -2282,7 +2282,7 @@ Lorem Ipsum Welsh
 <<timed 12s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>Once you have them ready I have some words from the BFG about Dream Jars to inspire your design. </span>
+        <span>Once you have them ready, I have some words from the BFG about Dream Jars to inspire your design. </span>
         </div>
         <</append>>
     <</timed>>
@@ -2333,7 +2333,7 @@ Lorem Ipsum Welsh
 <<timed 7s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>I’ve sent over some templates we have here in the Library portal or you can use real jars if you’d like.
+        <span>I’ve sent over some templates we have here in the Library portal, or you can use real jars if you’d like.
 </span>
         </div>
         <</append>>
@@ -2342,7 +2342,7 @@ Lorem Ipsum Welsh
 <<timed 12s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>Once you have them ready I have some quotes from the BFG about Dream Jars to inspire your design. </span>
+        <span>Once you have them ready, I have some quotes from the BFG about Dream Jars to inspire your design. </span>
         </div>
         <</append>>
     <</timed>>
@@ -2440,9 +2440,9 @@ Lorem Ipsum Welsh
 </p>
 
 :: stage2-exercise-dreamJar-b-vn-transcript-eng-ks2  [nobr]
-<p>Hello - I’ve found some quotes in the BFG book about one of the Dream Jars - obviously you can design your own but this might inspire your ideas --> </p>
+<p>Hello - I’ve found some quotes in the BFG book about one of the Dream Jars. Obviously you can design your own but this might inspire your ideas --> </p>
 <p>...</p>
-<p>So Dream Jars when filled are colourful and vibrant and Dreams are alive!  Each of them are unique. Discuss the quotes and then I’ll leave you to design yours. </p>
+<p>So, Dream Jars when filled are colourful and vibrant - and Dreams are alive!  Each of them are unique. Discuss the quotes and then I’ll leave you to design yours. </p>
 <p>Message me the word <span class="codeword-text">COLOURFUL</span> when you are ready for the next part. 
 </p>
 
@@ -2956,9 +2956,9 @@ Have you ever imagined a different version of your classroom, school or town?
     <</timed>>
 
 :: stage2-exercise-dreamJar-outro-vn-transcript-eng [nobr]
-<p>Thank you for all of your hard work - I’m getting messages from people who are joining the Dream Team from across the UK - all stepping up to the challenge together. It’s incredibly inspiring but making me realise I need to know my stuff. I think what you have been exploring will help though - I’ve got to do some more investigating. </p>
+<p>Thank you for all of your hard work! I’m getting messages from people who are joining the Dream Team from across the UK - all stepping up to the challenge together. It’s incredibly inspiring, but making me realise I need to know my stuff. I think what you have been exploring will help though - I’ve got to do some more investigating. </p>
 
-<p>Keep adding to your Dream Jar - maybe you’ll have a dream about flying kites with 2 Pink Hippotamuses both called Denise. Or daydream about what your park would look like if it had the world’s largest water slide in it. Or dream about learning how to make pancakes. Mmmm pancakes. </p>
+<p>Keep adding to your Dream Jar. Maybe you’ll have a dream about flying kites with 2 Pink Hippotamuses both called Denise. Or daydream about what your park would look like if it had the world’s largest water slide in it. Or dream about learning how to make pancakes. Mmmm pancakes. </p>
 
 <p>We all need dreams. </p>
 
