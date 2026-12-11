@@ -2717,9 +2717,9 @@ Lorem ipsum Welsh
     <<replace "#videoWrapper">>
          <div class="picture-container">
       <div class="dreamjar-example">
-      <<include "night-time-dreamJar-label-question">>
-        <<include "day-dreamJar-label-question">>
-        <<include "future-dreamJar-label-question">>
+      <<include "nightJar-2">>
+        <<include "dayJar-2">>
+        <<include "futureJar-2">>
     </div>
       </div>
         <</replace>>
@@ -2899,6 +2899,27 @@ Have you ever imagined a different version of your classroom, school or town?
 
   <div class="dream-jar-item" data-jar="future">
             <img class="dream-jar-image" src="assets/img/imgs/JARBG3.png" alt="Dream jar">
+            <div class="dream-jar-slot"></div>
+        </div>
+
+:: nightJar-2 [nobr]
+
+  <div class="dream-jar-item" data-jar="night">
+            <img class="dream-jar-image" src="assets/img/imgs/JARBG1-2.png" alt="Dream jar">
+            <div class="dream-jar-slot"></div>    
+    </div>
+
+:: dayJar-2 [nobr]
+
+  <div class="dream-jar-item" data-jar="day">
+            <img class="dream-jar-image" src="assets/img/imgs/JARBG2-2.png" alt="Dream jar">
+            <div class="dream-jar-slot"></div>
+        </div>
+
+:: futureJar-2 [nobr]
+
+  <div class="dream-jar-item" data-jar="future">
+            <img class="dream-jar-image" src="assets/img/imgs/JARBG3-2.png" alt="Dream jar">
             <div class="dream-jar-slot"></div>
         </div>
 
