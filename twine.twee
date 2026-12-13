@@ -6301,9 +6301,16 @@ Lorem Ipsum Welsh
 <<timed 5s>>
     <<append "#chatHistory">>
          <div class="message-received">
-            <span>But remember what the BFG said: “You has the biggest, bestest, most delumptious Dreams in your thinkings” <br>
-        That’s what we need! 
+            <span>But remember what the BFG said: “You has the biggest, bestest, most delumptious Dreams in your thinkings”
         </span>
+        </div>
+        <</append>>
+<</timed>>
+
+<<timed 6s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+            <span> That’s what we need!</span>
         </div>
         <</append>>
 <</timed>>
@@ -6319,14 +6326,20 @@ Lorem Ipsum Welsh
 <<timed 10s>>
     <<append "#chatHistory">>
         <div class="message-received">
-            <span>Once you have decided what you want to share with The BFG, read it to someone else.<br>
-            Together you can decide if the dream needs some more adventure, some surprises or some new words to make it the bestest dream you've ever written!
-            </span>
+            <span>Once you have decided what you want to share with The BFG, read it to someone else.</span>
         </div>
         <</append>>
     <</timed>>
 
 <<timed 12s>>
+    <<append "#chatHistory">>
+        <div class="message-received">
+            <span>Together you can decide if the dream needs some more adventure, some surprises or some new words to make it the bestest dream you've ever written!</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 14s>>
     <<append "#chatHistory">>
          <div class="message-received">
         <span>When you’re ready to move on, send me the word BOOK. </span>
@@ -6335,7 +6348,7 @@ Lorem Ipsum Welsh
     <</timed>>
 
 
-<<timed 13s>>
+<<timed 15s>>
     <<append "#chatInputWrapper">>
       /* $codewordsStage3.codeword10 */
       <<include "codeword-chat">>
@@ -6377,7 +6390,7 @@ Lorem Ipsum Welsh
 <<timed 7s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>Importantly, there’s a front cover to design - unique to your Dream Team Dream Book. I’ve sent over a design but I need you to add to it. </span>
+        <span>Importantly, there’s a front cover to design - unique to your Dream Team Dream Book. I’ve sent over a design but it’s plain at the moment and needs sprucing up! </span>
         </div>
         <</append>>
     <</timed>>
