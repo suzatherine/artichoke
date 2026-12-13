@@ -1561,9 +1561,9 @@ codeword11: {
             <</for>>
 
             <<if $nextPassage isnot "">>
+                <<if _entry.playCorrectAnswer isnot false>><<audio "correct-answer" "play">><</if>>
                  <<replace "#codeword-input-btn">>
                     <<type 70ms>> <span class="correct-label">Confirmed!</span><</type>>
-                    <<if _entry.playCorrectAnswer isnot false>><<audio "correct-answer" "play">><</if>>
                 <</replace>>
                 <<set $userchoices.stage to _entry.stage>>
                 <<timed 3s>>

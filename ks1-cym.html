@@ -1534,9 +1534,9 @@ codeword11: {
             &lt;&lt;/for&gt;&gt;
 
             &lt;&lt;if $nextPassage isnot &quot;&quot;&gt;&gt;
+                &lt;&lt;if _entry.playCorrectAnswer isnot false&gt;&gt;&lt;&lt;audio &quot;correct-answer&quot; &quot;play&quot;&gt;&gt;&lt;&lt;/if&gt;&gt;
                  &lt;&lt;replace &quot;#codeword-input-btn&quot;&gt;&gt;
                     &lt;&lt;type 70ms&gt;&gt; &lt;span class=&quot;correct-label&quot;&gt;Confirmed!&lt;/span&gt;&lt;&lt;/type&gt;&gt;
-                    &lt;&lt;if _entry.playCorrectAnswer isnot false&gt;&gt;&lt;&lt;audio &quot;correct-answer&quot; &quot;play&quot;&gt;&gt;&lt;&lt;/if&gt;&gt;
                 &lt;&lt;/replace&gt;&gt;
                 &lt;&lt;set $userchoices.stage to _entry.stage&gt;&gt;
                 &lt;&lt;timed 3s&gt;&gt;
