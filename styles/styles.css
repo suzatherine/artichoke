@@ -3200,7 +3200,7 @@ main.entry-page-content .codeinput > .input-btn > button {
   background: var(--palette-ice);
   color: var(--palette-navy);
   cursor: grab;
-  font-weight: 700;
+  font-weight: 400;
   text-align: left;
   touch-action: none;
 }
