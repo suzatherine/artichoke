@@ -699,6 +699,7 @@ input[type='text']::placeholder {
 
 .temp-label.correct-label {
   background: var(--palette-green);
+  font-family: var(--font-body);
   color: black;
   border-radius: 8px;
 }
@@ -709,6 +710,7 @@ input[type='text']::placeholder {
   justify-content: left;
   padding: 0.5rem;
   font-weight: 800;
+  font-family: var(--font-body);
   background: rgb(226, 89, 89);
   color: black;
   margin-left: 1rem;
@@ -1246,6 +1248,7 @@ input[type='text']::placeholder {
 #codeword-input-btn > .macro-type > .correct-label {
   color: black;
   font-weight: 800;
+  font-family: var(--font-body);
 }
 
 @media screen and (max-width: 768px) {
