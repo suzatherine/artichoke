@@ -2192,14 +2192,23 @@ main.tutorials-menu > .bubble-grid {
   width: 100%;
   height: auto;
   gap: 2rem;
-  flex-wrap: wrap;
+  justify-content: safe center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 2rem;
+  scrollbar-width: none;
+}
+
+main.tutorials-menu > .bubble-grid::-webkit-scrollbar {
+  display: none;
 }
 
 main.tutorials-menu .bubble-btn {
   width: min(450px, 100%);
   height: auto;
   aspect-ratio: 9 / 11;
-  flex: 0 1 450px;
+  flex: 0 0 450px;
   font-size: clamp(1rem, 1.6vw, 2rem);
 }
 
