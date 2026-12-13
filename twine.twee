@@ -4841,7 +4841,7 @@ Lorem Ipsum Welsh
 /* PUT QUESTION INTO EXERCISE AREA  */
 <<timed 7s>>
     <<replace "#videoWrapper">>
-         <div class="mapping-question">
+        <div class="mapping-question">
         <span>What could be added or changed in this place to make everyone in it happier? </span>
         </div>
         <</replace>>
@@ -4862,7 +4862,6 @@ Lorem Ipsum Welsh
         <<replace "#chatHistory">><</replace>>
         <<replace "#chatInputWrapper">><</replace>>
         <<replace "#videoWrapper">>
-             <h1>What could be added or changed in this place to make everyone in it happier?</h1>
              /* VIDEO 9 */
           <iframe width='800px' height='450px' 
       src="https://player.vimeo.com/video/1253660828?h=acf3042487&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;loop=1"></iframe>
