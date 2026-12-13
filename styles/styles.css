@@ -2673,6 +2673,15 @@ body:is(
   gap: 2rem;
 }
 
+#passage-stage3-tutorial3-b .mapping-question {
+  color: #fff;
+  font-size: 4.5rem;
+}
+
+#passage-stage3-tutorial3-b .mapping-progress {
+  color: #fff;
+}
+
 @keyframes mapping-question-fade-in {
   from {
     opacity: 0;
