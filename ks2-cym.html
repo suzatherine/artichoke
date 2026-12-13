@@ -3814,14 +3814,20 @@ Have you ever imagined a different version of your classroom, school or town?
 &lt;&lt;timed 13s&gt;&gt;
     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
          &lt;div class=&quot;message-received&quot;&gt;
-        &lt;span&gt;Decide how you want to map and then I’ll send you some prompts. &lt;br/&gt;
-Teacher, I’ve sent you some thoughts on how you could map the area. 
-&lt;/span&gt;
+        &lt;span&gt;Decide how you want to map and then I’ll send you some prompts.&lt;/span&gt;
         &lt;/div&gt;
         &lt;&lt;/append&gt;&gt;
     &lt;&lt;/timed&gt;&gt;
 
-&lt;&lt;timed 15s&gt;&gt;
+    &lt;&lt;timed 15s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;Teacher, I’ve sent you some thoughts on how you could map the area.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 17s&gt;&gt;
     &lt;&lt;replace &quot;#chatInputWrapper&quot;&gt;&gt;
         &lt;div class=&quot;btn-option-wrapper&quot;&gt;
             &lt;&lt;include &quot;nextBtn&quot;&gt;&gt;
@@ -4152,6 +4158,14 @@ Teacher, I’ve sent you some thoughts on how you could map the area.
         &lt;&lt;/append&gt;&gt;
     &lt;&lt;/timed&gt;&gt;
 
+    &lt;&lt;timed 3s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;Teacher, make sure everyone understands the question before you click Daydream to begin to Doodle.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
 /* PUT QUESTION INTO EXERCISE AREA  */
 &lt;&lt;timed 7s&gt;&gt;
     &lt;&lt;replace &quot;#videoWrapper&quot;&gt;&gt;
@@ -4225,7 +4239,7 @@ Teacher, I’ve sent you some thoughts on how you could map the area.
 &lt;&lt;/timed&gt;&gt;
 &lt;&lt;include &quot;choose-messages-language-ks-specific&quot;&gt;&gt;
 
-&lt;&lt;timed 0.1s&gt;&gt;
+&lt;&lt;timed 20s&gt;&gt;
     &lt;&lt;replace &quot;#videoWrapper&quot;&gt;&gt;
         &lt;div id=&quot;picture-container&quot;&gt;
         &lt;&lt;include &quot;day-dreamers-guide-img&quot;&gt;&gt;
@@ -4342,14 +4356,21 @@ Now, you are going to take the doodle into our Dreams for the BFG.&lt;/span&gt;
 &lt;&lt;timed 20s&gt;&gt;
     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
          &lt;div class=&quot;message-received&quot;&gt;
-        &lt;span&gt;Teacher - you should have a template in your inbox. &lt;br/&gt;
+        &lt;span&gt;Teacher - you should have a template in your inbox. &lt;br/&gt;&lt;/span&gt;
         &lt;span&gt;Here&#39;s my example.&lt;/span&gt;
-When you have done send me the message &lt;span class=&quot;codeword-text&quot;&gt;POSTED&lt;/span&gt;&lt;/span&gt;
         &lt;/div&gt;
         &lt;&lt;/append&gt;&gt;
     &lt;&lt;/timed&gt;&gt;
 
-&lt;&lt;timed 22s&gt;&gt;
+    &lt;&lt;timed 23s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+When you have done this send me the message &lt;span class=&quot;codeword-text&quot;&gt;POSTED&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 25s&gt;&gt;
     &lt;&lt;append &quot;#chatInputWrapper&quot;&gt;&gt;
         /* $codewordsStage3.codeword4 */
       &lt;&lt;include &quot;codeword-chat&quot;&gt;&gt;

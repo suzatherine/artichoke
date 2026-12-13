@@ -4877,6 +4877,14 @@ Lorem Ipsum Welsh
         <</append>>
     <</timed>>
 
+    <<timed 3s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>Teacher, make sure everyone understands the question before you click Daydream to begin to Doodle.</span>
+        </div>
+        <</append>>
+    <</timed>>
+
 /* PUT QUESTION INTO EXERCISE AREA  */
 <<timed 7s>>
     <<replace "#videoWrapper">>
@@ -4958,7 +4966,7 @@ Lorem Ipsum Welsh
 <</timed>>
 <<include "choose-messages-language-ks-specific">>
 
-<<timed 0.1s>>
+<<timed 20s>>
     <<replace "#videoWrapper">>
         <div id="picture-container">
         <<include "day-dreamers-guide-img">>
@@ -5082,14 +5090,21 @@ Now, you are going to take the doodle into our Dreams for the BFG.</span>
 <<timed 20s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>Teacher - you should have a template in your inbox. <br/>
+        <span>Teacher - you should have a template in your inbox. <br/></span>
         <span>Here's my example.</span>
-When you have done send me the message <span class="codeword-text">POSTED</span></span>
         </div>
         <</append>>
     <</timed>>
 
-<<timed 22s>>
+    <<timed 23s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+When you have done this send me the message <span class="codeword-text">POSTED</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 25s>>
     <<append "#chatInputWrapper">>
         /* $codewordsStage3.codeword4 */
       <<include "codeword-chat">>
