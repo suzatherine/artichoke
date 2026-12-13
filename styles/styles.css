@@ -2489,7 +2489,8 @@ body:is(
   height: 100%;
 }
 
-.dreamjar-example > .macro-timed {
+.dreamjar-example > .macro-timed,
+.dreamjar-example > .dreamjar-example-slot {
   display: flex;
   flex: 1 1 0;
   align-items: center;

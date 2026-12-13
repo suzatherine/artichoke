@@ -2496,27 +2496,53 @@ codeword11: {
 &lt;&lt;include &quot;choose-messages-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="89" name="stage2-exercise-dreamJar-d-messages-eng" tags="nobr" position="1100,1100" size="100,100">&lt;&lt;timed 1s&gt;&gt;
     &lt;&lt;replace &quot;#chatHistory&quot;&gt;&gt;
          &lt;div class=&quot;message-received&quot;&gt;
-        &lt;span&gt;So, they were my examples - but have you got any you’d like to add to your jar? 
-        &lt;br/&gt;
-        Teacher, I’ll leave you to hold these conversations and maybe add some dreams to your jars.  &lt;/span&gt;
+        &lt;span&gt;So, they were my examples - but have you got any you’d like to add to your jar? &lt;/span&gt;
         &lt;/div&gt;
         &lt;&lt;/replace&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;  
+
+&lt;&lt;timed 4s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I’ve sent some Dream Jar Label templates you can use to add to your Dream Jar.  &lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;    
+
+&lt;&lt;timed 7s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I’ll leave you to hold these conversations and maybe add some dreams to your jars.  &lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
     &lt;&lt;/timed&gt;&gt;
 
- &lt;&lt;timed 6s&gt;&gt;
+
+     &lt;&lt;timed 8s&gt;&gt;
     &lt;&lt;replace &quot;#videoWrapper&quot;&gt;&gt;
          &lt;div class=&quot;picture-container&quot;&gt;
       &lt;div class=&quot;dreamjar-example&quot;&gt;
-      &lt;&lt;include &quot;nightJar-2&quot;&gt;&gt;
-        &lt;&lt;include &quot;dayJar-2&quot;&gt;&gt;
-        &lt;&lt;include &quot;futureJar-2&quot;&gt;&gt;
-    &lt;/div&gt;
+        &lt;div class=&quot;dreamjar-example-slot&quot;&gt;&lt;&lt;include &quot;nightJar-2&quot;&gt;&gt;&lt;/div&gt;
+        &lt;div class=&quot;dreamjar-example-slot&quot; id=&quot;dayJarExample&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;dreamjar-example-slot&quot; id=&quot;futureJarExample&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
       &lt;/div&gt;
         &lt;&lt;/replace&gt;&gt;
-    &lt;&lt;/timed&gt;&gt;   
-
+    &lt;&lt;/timed&gt;&gt; 
 
 &lt;&lt;timed 10s&gt;&gt;
+    &lt;&lt;replace &quot;#dayJarExample&quot;&gt;&gt;
+        &lt;&lt;include &quot;dayJar-2&quot;&gt;&gt;
+    &lt;&lt;/replace&gt;&gt;
+&lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 13s&gt;&gt;
+    &lt;&lt;replace &quot;#futureJarExample&quot;&gt;&gt;
+        &lt;&lt;include &quot;futureJar-2&quot;&gt;&gt;
+    &lt;&lt;/replace&gt;&gt;
+&lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 15s&gt;&gt;
     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
          &lt;div class=&quot;message-received&quot;&gt;
         &lt;span&gt;Let me know when you have filled your Dream Jars then send me the word FILLED&lt;/span&gt;
@@ -2525,7 +2551,7 @@ codeword11: {
     &lt;&lt;/timed&gt;&gt;
 
 
-&lt;&lt;timed 15s&gt;&gt;
+&lt;&lt;timed 17s&gt;&gt;
     &lt;&lt;append &quot;#chatInputWrapper&quot;&gt;&gt;
         /* $codewordsStage2.codeword4 */
      &lt;&lt;include &quot;codeword-chat&quot;&gt;&gt;

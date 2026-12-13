@@ -2738,27 +2738,53 @@ Lorem ipsum Welsh
 <<timed 1s>>
     <<replace "#chatHistory">>
          <div class="message-received">
-        <span>So, they were my examples - but have you got any you’d like to add to your jar? 
-        <br/>
-        Teacher, I’ll leave you to hold these conversations and maybe add some dreams to your jars.  </span>
+        <span>So, they were my examples - but have you got any you’d like to add to your jar? </span>
         </div>
         <</replace>>
+    <</timed>>  
+
+<<timed 4s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I’ve sent some Dream Jar Label templates you can use to add to your Dream Jar.  </span>
+        </div>
+        <</append>>
+    <</timed>>    
+
+<<timed 7s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I’ll leave you to hold these conversations and maybe add some dreams to your jars.  </span>
+        </div>
+        <</append>>
     <</timed>>
 
- <<timed 6s>>
+
+     <<timed 8s>>
     <<replace "#videoWrapper">>
          <div class="picture-container">
       <div class="dreamjar-example">
-      <<include "nightJar-2">>
-        <<include "dayJar-2">>
-        <<include "futureJar-2">>
-    </div>
+        <div class="dreamjar-example-slot"><<include "nightJar-2">></div>
+        <div class="dreamjar-example-slot" id="dayJarExample"></div>
+        <div class="dreamjar-example-slot" id="futureJarExample"></div>
+      </div>
       </div>
         <</replace>>
-    <</timed>>   
-
+    <</timed>> 
 
 <<timed 10s>>
+    <<replace "#dayJarExample">>
+        <<include "dayJar-2">>
+    <</replace>>
+<</timed>>
+
+<<timed 13s>>
+    <<replace "#futureJarExample">>
+        <<include "futureJar-2">>
+    <</replace>>
+<</timed>>
+
+<<timed 15s>>
     <<append "#chatHistory">>
          <div class="message-received">
         <span>Let me know when you have filled your Dream Jars then send me the word FILLED</span>
@@ -2767,7 +2793,7 @@ Lorem ipsum Welsh
     <</timed>>
 
 
-<<timed 15s>>
+<<timed 17s>>
     <<append "#chatInputWrapper">>
         /* $codewordsStage2.codeword4 */
      <<include "codeword-chat">>
