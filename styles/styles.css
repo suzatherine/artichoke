@@ -2601,6 +2601,11 @@ body:is(
   position: relative;
 }
 
+#videoWrapper:has(> .pep-talk-title) {
+  justify-content: flex-start;
+  overflow-y: auto;
+}
+
 .mapping-questions-title {
   position: absolute;
   top: 1rem;
@@ -2617,16 +2622,14 @@ body:is(
 
 
 .pep-talk-title {
-  position: absolute;
-  top: 1rem;
-  left: 50%;
-  z-index: 20;
+  align-self: center;
+  flex: 0 0 auto;
   width: max-content;
-  max-width: calc(100vw - 2rem);
+  max-width: 100%;
   margin: 0;
-  transform: translateX(-50%);
   font-family: var(--font-headings);
-  font-size: clamp(4rem, 8vw, 6rem);
+  font-size: clamp(5rem, 10vw, 8rem);
+  color: #fff;
   text-align: center;
 }
 
@@ -2642,14 +2645,18 @@ body:is(
 }
 
 #pepTalkQuoteContent {
+  --quote-font-size: 4.5rem;
   display: flex;
   flex-direction: column;
+  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
   width: 100%;
   gap: 1rem;
-  padding-top: 3rem;
+  margin-block: auto;
   box-sizing: border-box;
+  color: #fff;
+  line-height: 1.2;
 }
 
 .accented-quote,
@@ -2658,7 +2665,7 @@ body:is(
   display: flex;
   flex-direction: column;
   max-width: 80%;
-  font-size: 3rem;
+  font-size: var(--quote-font-size, 3rem);
   font-weight: bold;
   margin-bottom: 1rem;
   text-align: center;

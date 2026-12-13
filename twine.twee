@@ -5956,16 +5956,25 @@ It might seem like a leap, but there are steps to get there.
     <</append>>
 <</timed>>
 
-<<timed 4s>>
+<<timed 3s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>Some steps will feel tricky. That’s okay, challenges are there to be overcome.
-You aren’t on your own. 
-And everyone goes further with a boost.
+You aren’t on your own.
 </span>
         </div>
     <</append>>
 <</timed>>
+
+<<timed 4s>>
+    <<append "#chatHistory">>
+        <div class="message-received">
+            <span>And everyone goes further with a boost.</span>
+        </div>
+    <</append>>
+<</timed>>
+
+
 
 <<timed 6s>>
     <<append "#chatHistory">>
@@ -5975,8 +5984,6 @@ And everyone goes further with a boost.
         </div>
     <</append>>
 <</timed>>
-
-
 
 <<timed 10s>>
     <<replace "#videoWrapper">>
@@ -6034,14 +6041,22 @@ And everyone goes further with a boost.
     <</append>>
 <</timed>>
 
-<<timed 3s>>
+<<timed 4s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>
             Some steps will feel tricky. That’s okay, challenges are there to be overcome.
             <br>
             You aren’t on your own. 
-            <br>
+          </span>
+        </div>
+    <</append>>
+<</timed>>
+
+<<timed 8s>>
+    <<append "#chatHistory">>
+        <div class="message-received">
+            <span>
             And everyone goes further with a boost.
           </span>
         </div>
@@ -6049,12 +6064,20 @@ And everyone goes further with a boost.
 <</timed>>
 
 
-<<timed 5s>>
+<<timed 12s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>
           Swap with someone and encourage them to carry on their journey to their Future Dreams- I call it a Pep Talk! 
-          <br>
+          </span>
+        </div>
+    <</append>>
+<</timed>>
+
+<<timed 15s>>
+    <<append "#chatHistory">>
+        <div class="message-received">
+            <span>
           When you’ve written a Pep Talk, read it to them to see if they like it.   
           </span>
         </div>
@@ -6062,7 +6085,7 @@ And everyone goes further with a boost.
 <</timed>>
 
 
-<<timed 7s>>
+<<timed 18s>>
     <<replace "#videoWrapper">>
              <h2 class="pep-talk-title"><span class="alt-ss10">P</span><span class="alt-ss17">EP </span><span class="alt-ss13">T</span>A<span class="alt-ss06">L</span>K</h2>
         <div id="pepTalkQuoteContent">
@@ -6073,7 +6096,7 @@ And everyone goes further with a boost.
     <</replace>>
 <</timed>>
 
-<<timed 9s>>
+<<timed 22s>>
     <<append "#pepTalkQuoteContent">>
         <div class="accented-quote">
             <span>When it gets hard, remember…</span>
@@ -6081,7 +6104,7 @@ And everyone goes further with a boost.
     <</append>>
 <</timed>>
 
-<<timed 12s>>
+<<timed 26s>>
     <<append "#pepTalkQuoteContent">>
         <div class="accented-quote">
             <span>I believe in you because…</span>
@@ -6089,7 +6112,7 @@ And everyone goes further with a boost.
     <</append>>
 <</timed>>
 
-<<timed 15s>>
+<<timed 27s>>
     <<append "#chatInputWrapper">>
         <div class="btn-option-wrapper">
             <<button "Next">>
