@@ -77,11 +77,16 @@ setup.updateSortingActivityCorrectness = function (list) {
                 var message = document.createElement("div");
                 message.className = "message-received";
                 var text = document.createElement("span");
-                text.append(firstLine, document.createElement("br"), secondLine);
+                if (secondLine) {
+                    text.append(firstLine, document.createElement("br"), secondLine);
+                } else {
+                    text.append(firstLine);
+                }
                 message.appendChild(text);
                 chatHistory.appendChild(message);
             };
-            addMessage("Amazing work.", "Now you’ve learnt how to structure a story - let’s make our own.");
+            addMessage("Amazing work.");
+            addMessage("Now you’ve learnt how to structure a story - let’s make our own.");
             addMessage("I’m going to take an image from a dream and make a story out of it.", "The story of the Surprise Present.");
             list.dataset.completionMessageShown = "true";
         }
