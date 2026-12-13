@@ -3048,8 +3048,8 @@ main.entry-page-content {
   justify-content: center;
   text-align: center;
 }
-
-#passage-stage1-a .entry-page-content > p {
+#passage-stage1-a .entry-page-content > p,
+#passage-stage1-b .entry-page-content > p {
   width: 50%;
   font-size: 3rem;
   line-height: 1.3;

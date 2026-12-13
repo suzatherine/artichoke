@@ -1725,12 +1725,33 @@ codeword11: {
 
 <<set $prevPassage to "stage1-a">>
 <<set $passage to "stage1-video">>
-<<set $nextPassage to $userchoices.landingPage>>
+<<set $nextPassage to "stage1-b">>
 
 <div class="page-wrapper bg login-bg">
     <<include "_templateFullScreenVideo">>
 </div>
 <<include "choose-video-language">>
+
+:: stage1-b [nobr]
+
+<<set $prevPassage to "stage1-video">>
+<<set $passage to "stage1-b">>
+<<set $nextPassage to $userchoices.landingPage>>
+
+
+<div class="page-wrapper full-screen-landing login-bg bg page-background">
+<main class="entry-page-content">
+    <p>URGENT REQUEST.</p>
+    <p>The BFG needs your help.</p>
+    <p>Log into the Local Library Portal and enter BEA when ready.</p>
+          <div class="large-button" style="text-align: center;">
+            <<button "Next">>
+                <<goto $nextPassage>>
+            <</button>>
+        </div>
+    </main>
+<<include "footer">>
+</div>    
 
 
 :: stage1-video-video-eng[nobr]
@@ -1914,7 +1935,9 @@ codeword11: {
 <<set $prevPassage to "stage2-intro-b">>
 <<set $passage to "stage2-video-rewatch">>
 <<set $nextPassage to "stage2-intro-b-post-rewatch">>
+<div class="page-wrapper bg login-bg">
 <<include "_templateFullScreenVideo">>
+</div>
 <<include "choose-video-language">>
 
 :: stage2-video-rewatch-video-eng[nobr]
@@ -1989,7 +2012,7 @@ Lorem Ipsum Welsh
 <<timed 2s>>
     <<append "#chatHistory">>
          <div class="message-received">
-        <span>If you need to rewatch my livefeed - the video transmission is available to <<button "rewatch here">>
+        <span>If you need to rewatch my livefeed on Local Libraries- the video transmission is available to <<button "rewatch here">>
             <<goto "stage2-video-rewatch">>
             <</button>></span>
             </div>
