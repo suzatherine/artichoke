@@ -2116,7 +2116,7 @@ input[type='text']::placeholder {
   color: black;
   font-weight: bold;
   text-align: center;
-  font-family: var(--font-headings);
+  font-family: var(--font-body);
   font-size: clamp(1.7rem, calc(1.2rem + 0.6vw), 2.4rem);
   cursor: grab;
   user-select: none;
@@ -2241,7 +2241,7 @@ main.tutorials-menu .tutorial-complete-btns a > span {
   z-index: 1;
   pointer-events: none;
   padding: 0 12%;
-  font-family: var(--font-headings);
+  font-family: var(--font-body);
   font-weight: 800;
   line-height: 1.1;
   text-align: center;
