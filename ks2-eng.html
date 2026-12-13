@@ -3569,12 +3569,44 @@ Have you ever imagined a different version of your classroom, school or town?
     &lt;&lt;timed 13s&gt;&gt;
      &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
          &lt;div class=&quot;message-received&quot;&gt;
-        &lt;span&gt;Well, that’s my story - it’s very simple now but I’ll add more exciting words like Magnificent, Forever, Unique or even a gobble funk word like Scrumdiddlyumptious!&lt;/span&gt;
+        &lt;span&gt;Well, that’s my story&lt;/span&gt;
         &lt;/div&gt;
         &lt;&lt;/append&gt;&gt;
     &lt;&lt;/timed&gt;&gt;
 
-&lt;&lt;timed 10s&gt;&gt;
+    &lt;&lt;timed 15s&gt;&gt;
+     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;It’s very simple now but I’ll add more exciting words like Magnificent&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+        &lt;&lt;timed 16s&gt;&gt;
+     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;Forever&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+       &lt;&lt;timed 17s&gt;&gt;
+     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;Unique&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+        &lt;&lt;timed 18s&gt;&gt;
+     &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;or even a gobble funk word like Scrumdiddlyumptious!&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 20s&gt;&gt;
     &lt;&lt;replace &quot;#chatInputWrapper&quot;&gt;&gt;
         &lt;div class=&quot;btn-option-wrapper&quot;&gt;
             &lt;&lt;include &quot;nextBtn&quot;&gt;&gt;
@@ -3685,6 +3717,7 @@ Have you ever imagined a different version of your classroom, school or town?
     &lt;&lt;append &quot;#chatInputWrapper&quot;&gt;&gt;
        &lt;div class=&quot;btn-option-wrapper&quot;&gt;
       &lt;&lt;button &quot;Dream Team Menu&quot;&gt;&gt;
+        &lt;&lt;audio &quot;complete-simple&quot; &quot;play&quot;&gt;&gt;
         &lt;&lt;goto $nextPassage&gt;&gt;
         &lt;&lt;/button&gt;&gt;
         &lt;/div&gt;
@@ -4122,7 +4155,7 @@ Teacher, I’ve sent you some thoughts on how you could map the area.
 /* PUT QUESTION INTO EXERCISE AREA  */
 &lt;&lt;timed 7s&gt;&gt;
     &lt;&lt;replace &quot;#videoWrapper&quot;&gt;&gt;
-         &lt;div class=&quot;mapping-question&quot;&gt;
+        &lt;div class=&quot;mapping-question&quot;&gt;
         &lt;span&gt;What could be added or changed in this place to make everyone in it happier? &lt;/span&gt;
         &lt;/div&gt;
         &lt;&lt;/replace&gt;&gt;
@@ -4143,7 +4176,6 @@ Teacher, I’ve sent you some thoughts on how you could map the area.
         &lt;&lt;replace &quot;#chatHistory&quot;&gt;&gt;&lt;&lt;/replace&gt;&gt;
         &lt;&lt;replace &quot;#chatInputWrapper&quot;&gt;&gt;&lt;&lt;/replace&gt;&gt;
         &lt;&lt;replace &quot;#videoWrapper&quot;&gt;&gt;
-             &lt;h1&gt;What could be added or changed in this place to make everyone in it happier?&lt;/h1&gt;
              /* VIDEO 9 */
           &lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
       src=&quot;https://player.vimeo.com/video/1253660828?h=acf3042487&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&amp;amp;loop=1&quot;&gt;&lt;/iframe&gt;

@@ -4203,7 +4203,7 @@ Then an <span class="codeword-text">ENDING</span> - I hide the book in the libra
         <</append>>
     <</timed>>
 
-<<timed 10s>>
+<<timed 20s>>
     <<replace "#chatInputWrapper">>
         <div class="btn-option-wrapper">
             <<include "nextBtn">>
@@ -4356,6 +4356,7 @@ Lorem Ipsum Welsh KS2
     <<append "#chatInputWrapper">>
        <div class="btn-option-wrapper">
       <<button "Dream Team Menu">>
+        <<audio "complete-simple" "play">>
         <<goto $nextPassage>>
         <</button>>
         </div>
