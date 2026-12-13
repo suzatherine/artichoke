@@ -874,49 +874,49 @@ setup.dreamJarDrag = () => {
         eng: ["BEA", "BEE"],
         cym: "BEA",
         stage: 2,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     }, 
     codeword2: {
         destinationPassage: "stage3-securityCheck-a",
         eng: "BFG", 
         cym: "BFG", 
           stage: 3,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     },
     codeword3: {
         destinationPassage: "stage3-tutorials-menu",
         eng: "DREAMS", 
         cym: "DREAMS",
         stage: 3,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     },
     codeword4: {
         destinationPassage: "stage4-video",
         eng: "DELIVERED", 
         cym: "DELIVERED",
         stage: 4,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     },
     codeword5: {
         destinationPassage: "stage5-video",
         eng: "DREAM TEAM", 
         cym: "DREAM TEAM",
         stage: 5,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     },
     codeword6: {
         destinationPassage: "stage1-a",
         eng: "LIBRARY",
         cym: "LIBRARY",
         stage: 1,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     },
     codeword7: {
         destinationPassage: "stage3-submission-call-bea",
         eng: "SEND",
         cym: "SEND",
         stage: 3,
-        playCorrectAnswer: false
+        playCorrectAnswer: true
     }
 }>>
 

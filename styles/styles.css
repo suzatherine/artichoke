@@ -369,7 +369,10 @@ button:focus,
 /* STRUCTURAL */
 
 body {
-  background-color: var(--main-bg-color);
+  background-image: url('../assets/img/bgs/01 LOGIN.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
   font-family: var(--font-body);
   font-size: 18px;
   min-height: 100vh;
