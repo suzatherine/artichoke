@@ -5495,38 +5495,108 @@ You aren’t on your own.
 
 /* STAGE 4 */</tw-passagedata><tw-passagedata pid="312" name="stage4-video" tags="nobr" position="225,3975" size="100,100">&lt;&lt;set $prevPassage to $userchoices.landingPage&gt;&gt;
 &lt;&lt;set $passage to &quot;stage4-video&quot;&gt;&gt;
-&lt;&lt;set $nextPassage to $userchoices.landingPage&gt;&gt;
+&lt;&lt;set $nextPassage to &quot;stage4-a&quot;&gt;&gt;
 &lt;div class=&quot;bg login-bg page-background&quot;&gt;
 &lt;&lt;include &quot;_templateFullScreenVideo&quot;&gt;&gt;
 &lt;/div&gt;
-&lt;&lt;include &quot;choose-video-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="313" name="stage4-video-video-eng" tags="nobr" position="350,3975" size="100,100">/* VIDEO 8 */
-&lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
-      src=&quot;https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&quot;&gt;&lt;/iframe&gt;
+&lt;&lt;include &quot;choose-video-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="313" name="stage4-a" tags="nobr" position="350,3975" size="100,100">&lt;&lt;set $prevPassage to &quot;stage4-video&quot;&gt;&gt;
+&lt;&lt;set $passage to &quot;stage4-a&quot;&gt;&gt;
+&lt;&lt;set $nextPassage to $userchoices.landingPage&gt;&gt;
+&lt;div class=&quot;page-wrapper bg login-bg&quot;&gt;
+&lt;&lt;include &quot;_templateFullScreenChat&quot;&gt;&gt;
+&lt;/div&gt;
+&lt;&lt;include &quot;choose-messages-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="314" name="stage4-a-messages-eng" tags="nobr" position="475,3975" size="100,100">&lt;&lt;timed 0.1s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I’ve received another letter from the BFG.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
 
-  &lt;&lt;button &quot;Replay&quot;&gt;&gt;
-         &lt;&lt;goto $passage&gt;&gt;
-        &lt;&lt;/button&gt;&gt;</tw-passagedata><tw-passagedata pid="314" name="stage4-video-video-cym" tags="nobr" position="475,3975" size="100,100">/* VIDEO 8 */
+&lt;&lt;timed 2s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;You can read it below&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+    &lt;&lt;timed 4s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;chat-image&quot;&gt;
+            &lt;a href=&quot;assets/img/letter/letter.jpg&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
+                &lt;img src=&quot;assets/img/letter/letter.jpg&quot; alt=&quot;BFG Letter&quot;&gt;
+            &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;   
+
+&lt;&lt;timed 7s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I need to get ready to meet him in person!&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 10s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I’m so excited.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 13s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I’ll reach out to you when I have met him.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+
+&lt;&lt;timed 16s&gt;&gt;
+    &lt;&lt;append &quot;#chatHistory&quot;&gt;&gt;
+         &lt;div class=&quot;message-received&quot;&gt;
+        &lt;span&gt;I couldn’t have done it without you Dream Team.&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;append &quot;#fullScreenChatMain&quot;&gt;&gt;
+        &lt;div class=&quot;bubbles-wrapper&quot;&gt;
+            &lt;div id=&quot;bubbles&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;&lt;/append&gt;&gt;
+    &lt;&lt;run setup.startBubblesColourful(20)&gt;&gt;
+    &lt;&lt;timed 4s&gt;&gt;
+        &lt;&lt;append &quot;#chatInputWrapper&quot;&gt;&gt;
+            &lt;&lt;button &quot;Finished&quot;&gt;&gt;
+                &lt;&lt;goto $nextPassage&gt;&gt;
+            &lt;&lt;/button&gt;&gt;
+        &lt;&lt;/append&gt;&gt;
+    &lt;&lt;/timed&gt;&gt;
+&lt;&lt;/timed&gt;&gt;</tw-passagedata><tw-passagedata pid="315" name="stage4-a-messages-cym" tags="nobr" position="600,3975" size="100,100">Lorem Ipsum Welsh</tw-passagedata><tw-passagedata pid="316" name="stage4-video-video-eng" tags="nobr" position="725,3975" size="100,100">/* VIDEO 8 */
+&lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
+      src=&quot;https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&quot;&gt;&lt;/iframe&gt;</tw-passagedata><tw-passagedata pid="317" name="stage4-video-video-cym" tags="nobr" position="850,3975" size="100,100">/* VIDEO 8 */
 &lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
       src=&#39;https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&#39;&gt;&lt;/iframe&gt;
 
-&lt;&lt;button &quot;Replay&quot;&gt;&gt;
-        &lt;&lt;goto $passage&gt;&gt;
-        &lt;&lt;/button&gt;&gt;
 
 
-/* STAGE 5  */</tw-passagedata><tw-passagedata pid="315" name="stage5-video" tags="nobr" position="600,3975" size="100,100">&lt;&lt;set $prevPassage to $userchoices.landingPage&gt;&gt;
+
+
+/* STAGE 5  */</tw-passagedata><tw-passagedata pid="318" name="stage5-video" tags="nobr" position="975,3975" size="100,100">&lt;&lt;set $prevPassage to $userchoices.landingPage&gt;&gt;
 &lt;&lt;set $passage to &quot;stage5-video&quot;&gt;&gt;
 &lt;&lt;set $nextPassage to $userchoices.landingPage&gt;&gt;
 &lt;div class=&quot;bg login-bg page-background&quot;&gt;
 &lt;&lt;include &quot;_templateFullScreenVideo&quot;&gt;&gt;
 &lt;/div&gt;
-&lt;&lt;include &quot;choose-video-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="316" name="stage5-video-video-eng" tags="nobr" position="725,3975" size="100,100">/* VIDEO 9 */
+&lt;&lt;include &quot;choose-video-language&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="319" name="stage5-video-video-eng" tags="nobr" position="1100,3975" size="100,100">/* VIDEO 9 */
 &lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
       src=&#39;https://player.vimeo.com/video/938105229?h=afecc81d56&amp;amp;badge=0&amp;amp;autoplay=1&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&#39;&gt;&lt;/iframe&gt;
 
    &lt;&lt;button &quot;Replay&quot;&gt;&gt;
          &lt;&lt;goto $passage&gt;&gt;
-        &lt;&lt;/button&gt;&gt;</tw-passagedata><tw-passagedata pid="317" name="stage5-video-video-cym" tags="nobr" position="850,3975" size="100,100">/* VIDEO 9 */
+        &lt;&lt;/button&gt;&gt;</tw-passagedata><tw-passagedata pid="320" name="stage5-video-video-cym" tags="nobr" position="1225,3975" size="100,100">/* VIDEO 9 */
 &lt;iframe width=&#39;800px&#39; height=&#39;450px&#39; 
       src=&#39;https://player.vimeo.com/video/938105229?h=afecc81d56&amp;amp;badge=0&amp;amp;autoplay=1&amp;amp;autopause=0&amp;amp;player_id=0&amp;amp;app_id=58479&#39;&gt;&lt;/iframe&gt;
 

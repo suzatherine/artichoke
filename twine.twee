@@ -6502,13 +6502,98 @@ Lorem ipsum welsh
 :: stage4-video [nobr]
 <<set $prevPassage to $userchoices.landingPage>>
 <<set $passage to "stage4-video">>
-<<set $nextPassage to $userchoices.landingPage>>
+<<set $nextPassage to "stage4-a">>
 <div class="bg login-bg page-background">
 <<include "_templateFullScreenVideo">>
 </div>
 <<include "choose-video-language">>
 
+:: stage4-a [nobr]
+<<set $prevPassage to "stage4-video">>
+<<set $passage to "stage4-a">>
+<<set $nextPassage to $userchoices.landingPage>>
+<div class="page-wrapper bg login-bg">
+<<include "_templateFullScreenChat">>
+</div>
+<<include "choose-messages-language">>
 
+:: stage4-a-messages-eng [nobr]
+<<timed 0.1s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I’ve received another letter from the BFG.</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 2s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>You can read it below</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+    <<timed 4s>>
+    <<append "#chatHistory">>
+         <div class="chat-image">
+            <a href="assets/img/letter/letter.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="assets/img/letter/letter.jpg" alt="BFG Letter">
+            </a>
+        </div>
+        <</append>>
+    <</timed>>   
+
+<<timed 7s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I need to get ready to meet him in person!</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 10s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I’m so excited.</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 13s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I’ll reach out to you when I have met him.</span>
+        </div>
+        <</append>>
+    <</timed>>
+
+<<timed 16s>>
+    <<append "#chatHistory">>
+         <div class="message-received">
+        <span>I couldn’t have done it without you Dream Team.</span>
+        </div>
+        <</append>>
+    <<append "#fullScreenChatMain">>
+        <div class="bubbles-wrapper">
+            <div id="bubbles"></div>
+        </div>
+    <</append>>
+    <<run setup.startBubblesColourful(20)>>
+    <<timed 4s>>
+        <<append "#chatInputWrapper">>
+            <<button "Finished">>
+                <<goto $nextPassage>>
+            <</button>>
+        <</append>>
+    <</timed>>
+<</timed>>
+
+
+
+
+:: stage4-a-messages-cym [nobr]
+Lorem Ipsum Welsh
 
 
 :: stage4-video-video-eng[nobr]
@@ -6516,19 +6601,15 @@ Lorem ipsum welsh
 <iframe width='800px' height='450px' 
       src="https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;autopause=0&amp;player_id=0&amp;app_id=58479"></iframe>
 
-  <<button "Replay">>
-         <<goto $passage>>
-        <</button>>
-    
+
 
 :: stage4-video-video-cym[nobr]
 /* VIDEO 8 */
 <iframe width='800px' height='450px' 
       src='https://player.vimeo.com/video/1247584109?h=3baf6a7b72&amp;autopause=0&amp;player_id=0&amp;app_id=58479'></iframe>
 
-<<button "Replay">>
-        <<goto $passage>>
-        <</button>>
+
+
 
 
 /* STAGE 5  */
