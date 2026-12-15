@@ -2208,11 +2208,11 @@ main.tutorials-menu > .bubble-grid::-webkit-scrollbar {
 }
 
 main.tutorials-menu .bubble-btn {
-  width: min(450px, 100%);
+  width: clamp(450px, 32vw, 650px);
   min-width: 0;
   height: auto;
   aspect-ratio: 9 / 11;
-  flex: 0 1 450px;
+  flex: 0 1 clamp(450px, 32vw, 650px);
   font-size: clamp(1rem, 1.6vw, 2rem);
 }
 
