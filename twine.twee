@@ -2494,7 +2494,7 @@ Lorem Ipsum Welsh
     <</append>>
 <</timed>>
 
-<<timed 8s>>
+<<timed 62s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>Remember, message me the word COLOURFUL when you want to move on.</span>
@@ -2526,7 +2526,7 @@ Lorem Ipsum Welsh
     <</timed>>
 
 :: stage2-exercise-dreamJar-b-vn-triggered-content-eng-ks2 [nobr]
-<<timed 5s>>
+<<timed 60s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>Discuss the quotes together. Make sure you understand what the words mean.
@@ -2536,7 +2536,7 @@ Lorem Ipsum Welsh
     <</append>>
 <</timed>>
 
-<<timed 8s>>
+<<timed 63s>>
     <<append "#chatHistory">>
         <div class="message-received">
             <span>Remember, message me the word COLOURFUL when you want to move on.</span>
